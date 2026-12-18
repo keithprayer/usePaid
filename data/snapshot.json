@@ -1,10 +1,10 @@
 {
   "version": 3,
   "mint": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
-  "generatedAt": "2026-12-18T15:17:41.261Z",
+  "generatedAt": "2026-12-18T19:51:24.557Z",
   "market": {
     "ok": true,
-    "checkedAt": "2026-12-18T15:17:39.460Z",
+    "checkedAt": "2026-12-18T19:51:22.108Z",
     "url": "https://api.dexscreener.com/token-pairs/v1/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
     "pairs": [
       {
@@ -22,48 +22,48 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001762",
-        "priceUsd": "0.0009774",
+        "priceNative": "0.00001670",
+        "priceUsd": "0.0009664",
         "txns": {
           "m5": {
             "buys": 0,
             "sells": 0
           },
           "h1": {
-            "buys": 4,
-            "sells": 11
+            "buys": 9,
+            "sells": 3
           },
           "h6": {
-            "buys": 132,
-            "sells": 165
+            "buys": 48,
+            "sells": 36
           },
           "h24": {
-            "buys": 355,
-            "sells": 423
+            "buys": 365,
+            "sells": 410
           }
         },
         "volume": {
-          "h24": 49878.48,
-          "h6": 14032.11,
-          "h1": 401.99
+          "h24": 48898.96,
+          "h6": 6148.08,
+          "h1": 1749.04
         },
         "priceChange": {
-          "h1": 0.38,
-          "h6": 1.7,
-          "h24": 16.29
+          "h1": -1.68,
+          "h6": 0.44,
+          "h24": 14.7
         },
         "liquidity": {
-          "base": 84874091,
-          "quote": 1464.6015,
-          "usd": 164186.03
+          "base": 87191978,
+          "quote": 1425.5095,
+          "usd": 166743.6
         },
-        "fdv": 798269,
-        "marketCap": 798269,
+        "fdv": 789265,
+        "marketCap": 789265,
         "pairCreatedAt": 1789500144000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -96,48 +96,50 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001729",
-        "priceUsd": "0.0009556",
+        "priceNative": "0.00001660",
+        "priceUsd": "0.0009610",
         "txns": {
           "m5": {
             "buys": 0,
-            "sells": 0
+            "sells": 3
           },
           "h1": {
             "buys": 0,
-            "sells": 2
+            "sells": 3
           },
           "h6": {
-            "buys": 16,
-            "sells": 22
+            "buys": 6,
+            "sells": 13
           },
           "h24": {
-            "buys": 101,
-            "sells": 92
+            "buys": 85,
+            "sells": 94
           }
         },
         "volume": {
-          "h24": 1204.53,
-          "h6": 104.57,
-          "h1": 4.3
+          "h24": 1027.63,
+          "h6": 84.01,
+          "h1": 12.84,
+          "m5": 12.84
         },
         "priceChange": {
-          "h1": -0.72,
-          "h6": -1.2,
-          "h24": 14.32
+          "m5": -2.35,
+          "h1": -2.35,
+          "h6": -0.17,
+          "h24": 14.11
         },
         "liquidity": {
-          "base": 7842366,
-          "quote": 64.6924,
-          "usd": 11068.99
+          "base": 7876979,
+          "quote": 64.1153,
+          "usd": 11279.7
         },
-        "fdv": 951016,
-        "marketCap": 951016,
+        "fdv": 956344,
+        "marketCap": 956344,
         "pairCreatedAt": 1789508239000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -170,46 +172,48 @@
           "name": "USD Coin",
           "symbol": "USDC"
         },
-        "priceNative": "0.0009625",
-        "priceUsd": "0.0009625",
+        "priceNative": "0.0009716",
+        "priceUsd": "0.0009716",
         "txns": {
           "m5": {
             "buys": 0,
             "sells": 0
           },
           "h1": {
-            "buys": 0,
+            "buys": 1,
             "sells": 0
           },
           "h6": {
-            "buys": 11,
-            "sells": 21
+            "buys": 12,
+            "sells": 2
           },
           "h24": {
-            "buys": 56,
-            "sells": 72
+            "buys": 63,
+            "sells": 69
           }
         },
         "volume": {
-          "h24": 3014.84,
-          "h6": 1032.87
+          "h24": 2784.84,
+          "h6": 102.56,
+          "h1": 18.26
         },
         "priceChange": {
-          "h6": 1.03,
-          "h24": 16.19
+          "h1": 0.25,
+          "h6": 0.94,
+          "h24": 14.67
         },
         "liquidity": {
-          "base": 6568320,
-          "quote": 3614.4415,
-          "usd": 9937.1
+          "base": 6501073,
+          "quote": 3698.6817,
+          "usd": 10015.21
         },
-        "fdv": 957909,
-        "marketCap": 957909,
+        "fdv": 966880,
+        "marketCap": 966880,
         "pairCreatedAt": 1791880520000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -242,50 +246,50 @@
           "name": "USD Coin",
           "symbol": "USDC"
         },
-        "priceNative": "0.0009758",
-        "priceUsd": "0.0009758",
+        "priceNative": "0.0009563",
+        "priceUsd": "0.0009563",
         "txns": {
           "m5": {
-            "buys": 1,
+            "buys": 5,
             "sells": 1
           },
           "h1": {
-            "buys": 28,
-            "sells": 33
+            "buys": 11,
+            "sells": 11
           },
           "h6": {
-            "buys": 290,
-            "sells": 214
+            "buys": 150,
+            "sells": 116
           },
           "h24": {
-            "buys": 758,
-            "sells": 724
+            "buys": 782,
+            "sells": 708
           }
         },
         "volume": {
-          "h24": 12160.87,
-          "h6": 4120.85,
-          "h1": 258.99,
-          "m5": 6.72
+          "h24": 12357.87,
+          "h6": 1932.88,
+          "h1": 265.83,
+          "m5": 132.4
         },
         "priceChange": {
-          "m5": 0.04,
-          "h1": 0.43,
-          "h6": 1.15,
-          "h24": 16.88
+          "m5": -2.68,
+          "h1": -2.72,
+          "h6": -0.43,
+          "h24": 13.26
         },
         "liquidity": {
-          "base": 4781209,
-          "quote": 1134.8901,
-          "usd": 5800.44
+          "base": 4864522,
+          "quote": 1058.6609,
+          "usd": 5710.82
         },
-        "fdv": 971057,
-        "marketCap": 971057,
+        "fdv": 951685,
+        "marketCap": 951685,
         "pairCreatedAt": 1790405159000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -318,8 +322,8 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001729",
-        "priceUsd": "0.0009491",
+        "priceNative": "0.00001657",
+        "priceUsd": "0.0009509",
         "txns": {
           "m5": {
             "buys": 0,
@@ -330,105 +334,34 @@
             "sells": 0
           },
           "h6": {
-            "buys": 11,
-            "sells": 9
+            "buys": 0,
+            "sells": 7
           },
           "h24": {
-            "buys": 50,
-            "sells": 41
+            "buys": 46,
+            "sells": 46
           }
         },
         "volume": {
-          "h24": 438.76,
-          "h6": 97.82
+          "h24": 441.35,
+          "h6": 39.19
         },
         "priceChange": {
-          "h6": -0.87,
-          "h24": 13.48
+          "h6": 0.19,
+          "h24": 10.93
         },
         "liquidity": {
-          "base": 465662,
-          "quote": 18.6048,
-          "usd": 1462.82
+          "base": 506685,
+          "quote": 17.9112,
+          "usd": 1509.59
         },
-        "fdv": 944520,
-        "marketCap": 944520,
+        "fdv": 946347,
+        "marketCap": 946347,
         "pairCreatedAt": 1789507010000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
-          "websites": [
-            {
-              "url": "https://usepaid.app/",
-              "label": "Website"
-            }
-          ],
-          "socials": [
-            {
-              "url": "https://x.com/UsePaid",
-              "type": "twitter"
-            }
-          ]
-        }
-      },
-      {
-        "chainId": "solana",
-        "dexId": "pancakeswap",
-        "url": "https://dexscreener.com/solana/2whz6w5rsenekbvbxvik9konxfrqslceytids1motb2l",
-        "pairAddress": "2whz6W5RSeNekBvBXViK9KonXfRQSLcEytiDS1moTb2L",
-        "baseToken": {
-          "address": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
-          "name": "Paid",
-          "symbol": "PAID"
-        },
-        "quoteToken": {
-          "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "name": "USD Coin",
-          "symbol": "USDC"
-        },
-        "priceNative": "0.0009690",
-        "priceUsd": "0.0009690",
-        "txns": {
-          "m5": {
-            "buys": 0,
-            "sells": 0
-          },
-          "h1": {
-            "buys": 1,
-            "sells": 1
-          },
-          "h6": {
-            "buys": 22,
-            "sells": 25
-          },
-          "h24": {
-            "buys": 83,
-            "sells": 79
-          }
-        },
-        "volume": {
-          "h24": 34.81,
-          "h6": 10.21,
-          "h1": 0.32
-        },
-        "priceChange": {
-          "h1": 0.28,
-          "h6": 0.49,
-          "h24": 17.02
-        },
-        "liquidity": {
-          "base": 104903,
-          "quote": 102.165,
-          "usd": 203.82
-        },
-        "fdv": 773079,
-        "marketCap": 773079,
-        "pairCreatedAt": 1794740648000,
-        "info": {
-          "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
-          "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -462,7 +395,7 @@
           "symbol": "STONK"
         },
         "priceNative": "0.01707",
-        "priceUsd": "0.0009861",
+        "priceUsd": "0.001105",
         "txns": {
           "m5": {
             "buys": 0,
@@ -470,37 +403,110 @@
           },
           "h1": {
             "buys": 0,
-            "sells": 0
+            "sells": 6
           },
           "h6": {
-            "buys": 6,
-            "sells": 8
+            "buys": 0,
+            "sells": 11
           },
           "h24": {
             "buys": 6,
-            "sells": 8
+            "sells": 19
           }
         },
         "volume": {
-          "h24": 4.3,
-          "h6": 4.3
+          "h24": 4.3
         },
         "priceChange": {
-          "h6": -2.85,
-          "h24": -2.85
+          "h1": 2.88,
+          "h6": 12.15,
+          "h24": 8.96
         },
         "liquidity": {
-          "base": 160341,
-          "quote": 590.7767,
-          "usd": 192.23
+          "base": 160342,
+          "quote": 590.7731,
+          "usd": 215.59
         },
-        "fdv": 981351,
-        "marketCap": 981351,
+        "fdv": 1100595,
+        "marketCap": 1100595,
         "pairCreatedAt": 1790415748000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
+          "websites": [
+            {
+              "url": "https://usepaid.app/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/UsePaid",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "solana",
+        "dexId": "pancakeswap",
+        "url": "https://dexscreener.com/solana/2whz6w5rsenekbvbxvik9konxfrqslceytids1motb2l",
+        "pairAddress": "2whz6W5RSeNekBvBXViK9KonXfRQSLcEytiDS1moTb2L",
+        "baseToken": {
+          "address": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
+          "name": "Paid",
+          "symbol": "PAID"
+        },
+        "quoteToken": {
+          "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "0.0009695",
+        "priceUsd": "0.0009695",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 15,
+            "sells": 6
+          },
+          "h24": {
+            "buys": 87,
+            "sells": 78
+          }
+        },
+        "volume": {
+          "h24": 36.13,
+          "h6": 4.84,
+          "h1": 0.53,
+          "m5": 0.53
+        },
+        "priceChange": {
+          "m5": -1.09,
+          "h1": -1.09,
+          "h6": 1.18,
+          "h24": 14.32
+        },
+        "liquidity": {
+          "base": 104900,
+          "quote": 102.2146,
+          "usd": 203.92
+        },
+        "fdv": 773284,
+        "marketCap": 773284,
+        "pairCreatedAt": 1794740648000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -533,8 +539,8 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001748",
-        "priceUsd": "0.0009594",
+        "priceNative": "0.00001732",
+        "priceUsd": "0.0009709",
         "txns": {
           "m5": {
             "buys": 0,
@@ -545,34 +551,106 @@
             "sells": 0
           },
           "h6": {
-            "buys": 4,
-            "sells": 17
+            "buys": 0,
+            "sells": 1
           },
           "h24": {
             "buys": 5,
-            "sells": 17
+            "sells": 18
           }
         },
         "volume": {
-          "h24": 0.2,
-          "h6": 0.2
+          "h24": 0.21,
+          "h6": 0.01
         },
         "priceChange": {
-          "h6": 0.22,
-          "h24": 0.22
+          "h6": 1.2,
+          "h24": 1.42
         },
         "liquidity": {
-          "base": 64380,
-          "quote": 0.254,
-          "usd": 75.7
+          "base": 64393,
+          "quote": 0.2538,
+          "usd": 76.74
         },
-        "fdv": 954771,
-        "marketCap": 954771,
+        "fdv": 966188,
+        "marketCap": 966188,
         "pairCreatedAt": 1789511447000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
+          "websites": [
+            {
+              "url": "https://usepaid.app/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/UsePaid",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "solana",
+        "dexId": "meteora",
+        "url": "https://dexscreener.com/solana/ejtllhayt7s5f9ia143pscbb9uzvzqg7q3q1kjtilmwh",
+        "pairAddress": "EjTLLhayt7s5F9iA143PsCbb9UzvzqG7Q3Q1KJTiLmWh",
+        "labels": [
+          "DLMM"
+        ],
+        "baseToken": {
+          "address": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
+          "name": "Paid",
+          "symbol": "PAID"
+        },
+        "quoteToken": {
+          "address": "So11111111111111111111111111111111111111112",
+          "name": "Wrapped SOL",
+          "symbol": "SOL"
+        },
+        "priceNative": "0.00001708",
+        "priceUsd": "0.0009705",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0
+          },
+          "h6": {
+            "buys": 1,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 1,
+            "sells": 2
+          }
+        },
+        "volume": {
+          "h24": 0.75,
+          "h6": 0.75
+        },
+        "priceChange": {
+          "h6": 1.13,
+          "h24": 1.13
+        },
+        "liquidity": {
+          "base": 6824.5962,
+          "quote": 0.6147,
+          "usd": 41.55
+        },
+        "fdv": 965794,
+        "marketCap": 965794,
+        "pairCreatedAt": 1789520955000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -605,8 +683,8 @@
           "name": "Seraphic Liquidity Router",
           "symbol": "SLR"
         },
-        "priceNative": "102.1104",
-        "priceUsd": "0.0009696",
+        "priceNative": "98.4267",
+        "priceUsd": "0.0009346",
         "txns": {
           "m5": {
             "buys": 0,
@@ -617,34 +695,34 @@
             "sells": 0
           },
           "h6": {
-            "buys": 3,
-            "sells": 2
+            "buys": 0,
+            "sells": 3
           },
           "h24": {
             "buys": 17,
-            "sells": 6
+            "sells": 9
           }
         },
         "volume": {
-          "h24": 0.68,
-          "h6": 0.15
+          "h24": 0.77,
+          "h6": 0.08
         },
         "priceChange": {
-          "h6": 3.28,
-          "h24": 14.38
+          "h6": -3.61,
+          "h24": 10.26
         },
         "liquidity": {
-          "base": 4446.2298,
-          "quote": 452786,
-          "usd": 8.61
+          "base": 4538.4667,
+          "quote": 443731,
+          "usd": 8.45
         },
-        "fdv": 773658,
-        "marketCap": 773658,
+        "fdv": 745748,
+        "marketCap": 745748,
         "pairCreatedAt": 1791768558000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -689,21 +767,19 @@
             "sells": 0
           },
           "h6": {
-            "buys": 3,
-            "sells": 4
+            "buys": 0,
+            "sells": 0
           },
           "h24": {
-            "buys": 16,
+            "buys": 13,
             "sells": 9
           }
         },
         "volume": {
-          "h24": 0.52,
-          "h6": 0.15
+          "h24": 0.46
         },
         "priceChange": {
-          "h6": 2.48,
-          "h24": 19.73
+          "h24": 13.25
         },
         "liquidity": {
           "base": 2423.1668,
@@ -716,7 +792,7 @@
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -749,48 +825,50 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001760",
-        "priceUsd": "0.0009698",
+        "priceNative": "0.00001654",
+        "priceUsd": "0.0009571",
         "txns": {
           "m5": {
             "buys": 0,
-            "sells": 0
+            "sells": 2
           },
           "h1": {
-            "buys": 4,
-            "sells": 3
+            "buys": 0,
+            "sells": 2
           },
           "h6": {
-            "buys": 31,
-            "sells": 40
+            "buys": 16,
+            "sells": 12
           },
           "h24": {
-            "buys": 147,
-            "sells": 142
+            "buys": 145,
+            "sells": 146
           }
         },
         "volume": {
-          "h24": 2.15,
-          "h6": 0.4,
-          "h1": 0.01
+          "h24": 2.2,
+          "h6": 0.17,
+          "h1": 0.02,
+          "m5": 0.02
         },
         "priceChange": {
-          "h1": 0.56,
-          "h6": 0.3,
-          "h24": 15.74
+          "m5": -2.3,
+          "h1": -2.3,
+          "h6": -0.74,
+          "h24": 12.96
         },
         "liquidity": {
-          "base": 1763.4319,
-          "quote": 0.03147,
-          "usd": 3.44
+          "base": 1818.9138,
+          "quote": 0.03053,
+          "usd": 3.5
         },
-        "fdv": 965088,
-        "marketCap": 965088,
+        "fdv": 952532,
+        "marketCap": 952532,
         "pairCreatedAt": 1789733889000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -820,48 +898,46 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001758",
-        "priceUsd": "0.0009767",
+        "priceNative": "0.00001744",
+        "priceUsd": "0.0009761",
         "txns": {
           "m5": {
             "buys": 0,
             "sells": 0
           },
           "h1": {
-            "buys": 9,
-            "sells": 11
+            "buys": 0,
+            "sells": 0
           },
           "h6": {
-            "buys": 34,
-            "sells": 41
+            "buys": 21,
+            "sells": 21
           },
           "h24": {
-            "buys": 41,
-            "sells": 51
+            "buys": 46,
+            "sells": 58
           }
         },
         "volume": {
-          "h24": 45.73,
-          "h6": 39.29,
-          "h1": 11.28
+          "h24": 51.02,
+          "h6": 22.26
         },
         "priceChange": {
-          "h1": 1.22,
-          "h6": 1.05,
-          "h24": 1.06
+          "h6": 1.2,
+          "h24": 0.99
         },
         "liquidity": {
-          "base": 602.5926,
-          "quote": 0.04448,
-          "usd": 3.05
+          "base": 3101.1481,
+          "quote": 0.0007352,
+          "usd": 3.06
         },
-        "fdv": 779208,
-        "marketCap": 779208,
+        "fdv": 778511,
+        "marketCap": 778511,
         "pairCreatedAt": 1794656126000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -906,7 +982,7 @@
             "sells": 0
           },
           "h6": {
-            "buys": 1,
+            "buys": 0,
             "sells": 0
           },
           "h24": {
@@ -918,7 +994,6 @@
           "h24": 5.42
         },
         "priceChange": {
-          "h6": -0.18,
           "h24": 5.2
         },
         "liquidity": {
@@ -932,7 +1007,7 @@
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -965,8 +1040,8 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001784",
-        "priceUsd": "0.0009875",
+        "priceNative": "0.00001729",
+        "priceUsd": "0.0009690",
         "txns": {
           "m5": {
             "buys": 0,
@@ -977,31 +1052,31 @@
             "sells": 0
           },
           "h6": {
-            "buys": 1,
-            "sells": 0
+            "buys": 0,
+            "sells": 1
           },
           "h24": {
-            "buys": 6,
-            "sells": 3
+            "buys": 5,
+            "sells": 4
           }
         },
         "volume": {},
         "priceChange": {
-          "h6": 6.85,
-          "h24": 19.4
+          "h6": -1.87,
+          "h24": 10.51
         },
         "liquidity": {
-          "base": 0.1177,
-          "quote": 0.000002126,
+          "base": 0.1207,
+          "quote": 0.000002074,
           "usd": 0
         },
-        "fdv": 787910,
-        "marketCap": 787910,
+        "fdv": 773215,
+        "marketCap": 773215,
         "pairCreatedAt": 1789681870000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -1032,48 +1107,48 @@
         "name": "Wrapped SOL",
         "symbol": "SOL"
       },
-      "priceNative": "0.00001762",
-      "priceUsd": "0.0009774",
+      "priceNative": "0.00001670",
+      "priceUsd": "0.0009664",
       "txns": {
         "m5": {
           "buys": 0,
           "sells": 0
         },
         "h1": {
-          "buys": 4,
-          "sells": 11
+          "buys": 9,
+          "sells": 3
         },
         "h6": {
-          "buys": 132,
-          "sells": 165
+          "buys": 48,
+          "sells": 36
         },
         "h24": {
-          "buys": 355,
-          "sells": 423
+          "buys": 365,
+          "sells": 410
         }
       },
       "volume": {
-        "h24": 49878.48,
-        "h6": 14032.11,
-        "h1": 401.99
+        "h24": 48898.96,
+        "h6": 6148.08,
+        "h1": 1749.04
       },
       "priceChange": {
-        "h1": 0.38,
-        "h6": 1.7,
-        "h24": 16.29
+        "h1": -1.68,
+        "h6": 0.44,
+        "h24": 14.7
       },
       "liquidity": {
-        "base": 84874091,
-        "quote": 1464.6015,
-        "usd": 164186.03
+        "base": 87191978,
+        "quote": 1425.5095,
+        "usd": 166743.6
       },
-      "fdv": 798269,
-      "marketCap": 798269,
+      "fdv": 789265,
+      "marketCap": 789265,
       "pairCreatedAt": 1789500144000,
       "info": {
         "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
         "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-        "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797606900000",
+        "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1797623400000",
         "websites": [
           {
             "url": "https://usepaid.app/",
@@ -1095,7 +1170,7 @@
       "id": "paid",
       "ok": true,
       "url": "https://usepaid.app/paid",
-      "checkedAt": "2026-12-18T15:17:39.491Z",
+      "checkedAt": "2026-12-18T19:51:22.136Z",
       "hash": "a63a92b391387bbaf9507af811a9e7e5f20d46a5af21bff825c7401ae0590fff",
       "data": {
         "paused": false,
@@ -1107,7 +1182,7 @@
       "id": "docs",
       "ok": true,
       "url": "https://usepaid.app/docs",
-      "checkedAt": "2026-12-18T15:17:39.492Z",
+      "checkedAt": "2026-12-18T19:51:22.137Z",
       "hash": "c92678c3bacb22b8a613016186c70dc06e0f1b8fe778b21adb0dfbfa09a6829d",
       "data": {
         "paused": true,
@@ -1119,7 +1194,7 @@
       "id": "disclosures",
       "ok": true,
       "url": "https://usepaid.app/legal/disclosures",
-      "checkedAt": "2026-12-18T15:17:39.492Z",
+      "checkedAt": "2026-12-18T19:51:22.137Z",
       "hash": "6c811fa0832c74cff469163b1f79295451af528d696c95abaea5c95202fea8fc",
       "data": {
         "paused": true,
@@ -1131,18 +1206,18 @@
       "id": "analytics",
       "ok": true,
       "url": "https://usepaid.app/analytics",
-      "checkedAt": "2026-12-18T15:17:39.493Z",
-      "hash": "720434b380718a5ef7ebd66a4e57201fd40d81b716d091a44d898b5cc32a0bca",
+      "checkedAt": "2026-12-18T19:51:22.138Z",
+      "hash": "55d44eb0075bcec29f1d398e018288fc56d05055f4ad46d73d3ddfd3bae8b0c2",
       "data": {
         "burnLinks": [
+          "https://solscan.io/tx/2fcydMJSqm8ZFeVuGVgUZJP9vv9QbKTexuiFnU3WzkTTU3jaUTd61q2T4NAgyijUY5YybrFXUZT1fxzoiYKW5W1A",
+          "https://solscan.io/tx/2cS4CUZFifx1u9fQbW7ajMdUraDQRYpeDc9wU5DkoLATzz4DUZFNc9kmmuQxoEqQwosn68dyK9YXrPyAqa6X43Y6",
+          "https://solscan.io/tx/4K8xF8mk1VE4RTQBju8VTBsHtLuMLtMXY3ByFNriQ31Txqo42uJZZDfoCTENAtdQaq5orTa2BV5KBK4F35ygGEFy",
           "https://solscan.io/tx/5ynU2KSk7HU3FDLVQ6mfPMNX7GEWCQQ5V9ckrN28aTyKGzsByKpCnuratBkxwp29KjcxW6LmucRvpcS98jwaTkAH",
           "https://solscan.io/tx/34rbiKcDbDgpTA2AWMYaLq2QYtK41vymNFWjts1F7VmLvRvX2DB6tFVwt7xNd8qLPgA4bTevfVLVUBQ292Yy6VKN",
           "https://solscan.io/tx/3AAyiFeQJrr3yupeDWSNmdpFyjeT3ZWkULkFtMCDCW9qQ3x1KHBnx9oM5yXDqV1aThKAJgJt9Pc7V8yPVfwxctjp",
           "https://solscan.io/tx/42u3HwPjr7cqjZH27qRkU8bFhjkf7rdzspZwpou5tuP5z5gWzJkfzDfU1RBWHs6VPfD1hVDLwxpFxr8oVUfM89A3",
-          "https://solscan.io/tx/4o8SezDpVaaHQcMmDWhHe41ApUETt57xdUbR3uVbrnVUdVCo6WxQh2AyuForG5NKJEuvQCarnVdWu5ezbdGLPQSd",
-          "https://solscan.io/tx/4EcC35yWVYY1gsKArufityuoFDRZiiip2VQG14LC8BvHnULiawFwQkDLoF2i7f9NysFf8BNBsm5h4jwAZLQvR5hu",
-          "https://solscan.io/tx/5HP3bAQTDJ5t1WJKMawhkVn76hNZEvQeqcFLgY3uspuBDzhRJrjD98SFbnXc7C24TArzwxHg9CbVSfcVpKaeFAHA",
-          "https://solscan.io/tx/5mYa2KG9GxKvFM87s2PFruMtN85Yq8szW8yybXX5nHdKYuvub4mvLDX98fi1NsNhkv4JgycgeDxQAe9DmV3ogU1A"
+          "https://solscan.io/tx/4o8SezDpVaaHQcMmDWhHe41ApUETt57xdUbR3uVbrnVUdVCo6WxQh2AyuForG5NKJEuvQCarnVdWu5ezbdGLPQSd"
         ],
         "notice": "官网记录需逐笔在 Solscan 核实；不将页面占位数字当作测量值。"
       }
@@ -1151,7 +1226,7 @@
       "id": "team",
       "ok": true,
       "url": "https://tw.rootdata.com/member/rylo?k=MzQ3NjM%3D",
-      "checkedAt": "2026-12-18T15:17:39.494Z",
+      "checkedAt": "2026-12-18T19:51:22.139Z",
       "hash": "a4bca7e374f0d8d353877fa25faef75ee7024740143641e3f1955989cd4414e2",
       "data": {
         "mentionsRylo": true
@@ -1160,7 +1235,7 @@
     {
       "id": "github",
       "ok": true,
-      "checkedAt": "2026-12-18T15:17:39.494Z",
+      "checkedAt": "2026-12-18T19:51:22.139Z",
       "url": "https://api.github.com/users/UsePaid",
       "data": {
         "publicRepos": 0,
@@ -1171,134 +1246,134 @@
     {
       "id": "security",
       "ok": true,
-      "checkedAt": "2026-12-18T15:17:39.495Z",
+      "checkedAt": "2026-12-18T19:51:22.140Z",
       "url": "https://api.rugcheck.xyz/v1/tokens/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump/report",
       "data": {
         "mintAuthority": null,
         "freezeAuthority": null,
         "token": {
-          "supply": 797757185182680,
+          "supply": 797553780916240,
           "decimals": 6
         },
         "topHolders": [
           {
             "address": "F1Gw5qjivGuLcTsUBeq7ztzE4mi9uaDm7vQdz9sB9mp8",
             "owner": "6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA",
-            "pct": 10.639088316333813,
-            "amount": 84874091481484
+            "pct": 10.811905413733603,
+            "amount": 86230760416320
           },
           {
             "address": "BfYD3vgkATsDaaerMtNFbW2nAkspTr695zhtnpB8fsqf",
             "owner": "GkEg3cEW2V1RmvuM2CuhJGJmgBRbyyC5dNvBt5KGuxPy",
-            "pct": 2.286582838102658,
+            "pct": 2.2871659971522007,
             "amount": 18241378886118
           },
           {
             "address": "4JswK49JB9YqVpJNTWsVYDStWScy9EpSzpZj7fXdsM7n",
             "owner": "DYbZngFdHcaEEo4iLpjtAXKgXCECftbAhZeampomtCQc",
-            "pct": 1.965919118986645,
+            "pct": 1.9664204975091297,
             "amount": 15683261026596
           },
           {
             "address": "EXAzaCgm2iS5ziqfu1kDcpz8QSBRiCUbYdh22y8cG9ZA",
             "owner": "J7rChsCMPnNuauGpjd25K3jjmhvsWAgA2JuJDKZcjsMe",
-            "pct": 1.9440377731554535,
+            "pct": 1.9445335711651202,
             "amount": 15508701018013
           },
           {
             "address": "7CPxAUpuee4buc54yyobrK6DTNYuTi7VvTMqW2nq5mbh",
             "owner": "GyVrpxQ2G8KdgcoKMus8bHHTsV9Xeiq7pAPYdgX1SHsC",
-            "pct": 1.8312487337061933,
+            "pct": 1.831715766543679,
             "amount": 14608918351708
           },
           {
             "address": "DQ12cNVPqXoeuoyW7MZPmV4CtzXRp2hK7ZexRri5hR1F",
             "owner": "BM9CcyErJcu2mjrFvUsRRrD3snGeHDDVirJLvL6EjvMN",
-            "pct": 1.6396402994305472,
+            "pct": 1.6400584653778618,
             "amount": 13080348299858
           },
           {
             "address": "H1BDhK8AHkjEDR5v3c8eJJYJW7woQfRG7jg7ZM7aWsTS",
             "owner": "9yxRLkRjByd8Rzsog991mjtLGSYzDhusc3Ssp55MbvfJ",
-            "pct": 1.6255908731305717,
+            "pct": 1.62600545598002,
             "amount": 12968267992073
           },
           {
             "address": "Entd2rpgaD6rqbq8mEU2GDLoUknhekX53iWc228XdSdp",
             "owner": "2GpJeLLs6onFUbA5APNKpQEfMnnxExPv7wUZMbHv2LjX",
-            "pct": 1.3917369871597678,
+            "pct": 1.3920919290429665,
             "amount": 11102681813912
           },
           {
             "address": "CjzT3bii46snQTbCy7kp5aoEMUkWdySri83JU42MZ4Po",
             "owner": "1nc1nerator11111111111111111111111111111111",
-            "pct": 1.328776094045031,
+            "pct": 1.3291149786859662,
             "amount": 10600406765234
           },
           {
             "address": "7DDiUzv1y8a3c9vQdrY34xMJrvkU6M5uXRStKbGzBiXX",
             "owner": "5PFH5mLSUNADTZDGYuK7Fqy1aDbs842NRMMtbQz3s7qL",
-            "pct": 1.290098490508769,
+            "pct": 1.2904275110003975,
             "amount": 10291853403967
           },
           {
             "address": "HpybJggGq6pMctrJRPyarzcfW7C2bZYSSXf9GsUvpioE",
             "owner": "JC6RNWAYcgQWmw2eWz7kEVCRHWm17chmWhhqirQ25WaB",
-            "pct": 1.2143990002721863,
+            "pct": 1.2147087147312314,
             "amount": 9687955281458
           },
           {
             "address": "Gox9nCpHpLMdGCFtQatjEtrn3CNUTbpScpuYNVLvrTK6",
             "owner": "7KLp2RYoAHj3YRHXFAd1tWYjTTFxTjR7YMfroWuYUHFu",
-            "pct": 1.1189302552107931,
+            "pct": 1.1192156217819316,
             "amount": 8926346508127
           },
           {
             "address": "2RwzKwiVeBQUr34CbLYj31JGVv5q8bbiwDEPgdBxhDte",
             "owner": "GymZHAcHfNdfbr9JV94KBRi3Mimow22NgzfvzBvpsunp",
-            "pct": 1.018310941730816,
+            "pct": 1.018570646837941,
             "amount": 8123648705159
           },
           {
             "address": "6odRBZuJsCqgdP4E4oBUg3hHvXkwkhk1boPcb3c5YVmi",
             "owner": "2VggAjReKFS361eHDhp4Pard8W5aR34q2ZRfvNYxgYmx",
-            "pct": 0.9974942660795688,
+            "pct": 0.9977486622022188,
             "amount": 7957582179435
           },
           {
             "address": "4fNfqPTH94RibhKKsn5WyM3q8ojwWsv9W2AyJWnfVWK8",
             "owner": "Gc5hVCBydc6k3Z7oc2cQEW4GThFQi2Fqk5HfKABqa2q8",
-            "pct": 0.9830518131099203,
-            "amount": 7842366473153
+            "pct": 0.9859724724839403,
+            "amount": 7863660733089
           },
           {
             "address": "5za9S11jpSq4mjQ1vEHzn9WptuNyn6zT1wREVjseFPbS",
             "owner": "F3eYcsARN1SLBef41Hq1nFWdrFF31sFNnAcXExiv789m",
-            "pct": 0.9673420451544864,
+            "pct": 0.9675887514002585,
             "amount": 7717040670513
           },
           {
             "address": "A96kBmrNfp4y8pZeDCKFsH1X1CiWySMZKhnrsBrb7QeW",
             "owner": "5CsJLF3t1Qmhy4NyHiM82QPX1arBNcK42ouU5RAG7q35",
-            "pct": 0.9636563252226419,
+            "pct": 0.9639020914801937,
             "amount": 7687637574931
           },
           {
             "address": "2z1P8cTTAGETqKzvf7pZjqDQJ3v7sFvjLpcqGmNhKcNG",
             "owner": "8kf6fTyk8R6SrKi41G6Gq8PVYVRxEZh9bDsC72HkhpjG",
-            "pct": 0.9470074298917166,
+            "pct": 0.9472489500953687,
             "amount": 7554819816175
           },
           {
             "address": "6rNkEKyF6g6xn1TrfCA8aRnnqib13RFk8rmqW2kNQvQe",
             "owner": "GooabfPAN3qF6RTiz72xfCxDLJ3xPfcu1MwTzg4gViC4",
-            "pct": 0.8887404581210321,
+            "pct": 0.8889671181974623,
             "amount": 7089990862286
           },
           {
             "address": "4ipeQUr9D7pRMcUiZY33nDfyyq2fYaVuVEqUxfkdojHY",
             "owner": "6dUaYX9Z6aQPY66BgD4yzu1saifGAZLrhQqF9BugJxJ1",
-            "pct": 0.8700532086880028,
+            "pct": 0.8702751028585423,
             "amount": 6940911987221
           }
         ],
@@ -1312,817 +1387,859 @@
   "protocol": {
     "analytics": {
       "ok": true,
-      "checkedAt": "2026-12-18T15:17:39.496Z",
+      "checkedAt": "2026-12-18T19:51:22.140Z",
       "url": "https://usepaid.app/analytics",
       "data": {
-        "asOf": "2026-12-18T15:17:15.372Z",
+        "asOf": "2026-12-18T19:50:09.963Z",
         "sourceUrl": "https://usepaid.app/analytics",
-        "totalRegistered": 49433,
+        "totalRegistered": 49438,
         "issuedViaUsePaid": null,
-        "totalFeesUsd": 6520373.618451,
-        "totalBurnedUsd": 1418283.493633,
-        "pendingBurnUsd": 5198.786178,
+        "totalFeesUsd": 6520934.399282,
+        "totalBurnedUsd": 1418408.362072,
+        "pendingBurnUsd": 5214.102438,
         "daily": [
           {
             "day": "2026-08-27",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 1,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-08-28",
             "feesClaimedUsd": 24.095934,
             "burnedUsd": 0,
             "registered": 5,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-08-29",
             "feesClaimedUsd": 1.415509,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-08-30",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-08-31",
             "feesClaimedUsd": 1.671825,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-01",
             "feesClaimedUsd": 36.574748,
             "burnedUsd": 0,
             "registered": 3,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-02",
             "feesClaimedUsd": 15.309854,
             "burnedUsd": 0,
             "registered": 3,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-03",
             "feesClaimedUsd": 20.391468,
             "burnedUsd": 0,
             "registered": 9,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-04",
             "feesClaimedUsd": 0.874345,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-05",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-06",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-07",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-08",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-09",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-10",
             "feesClaimedUsd": 18.09303,
             "burnedUsd": 0,
             "registered": 2,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-11",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-12",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-13",
             "feesClaimedUsd": 0,
             "burnedUsd": 0,
             "registered": 0,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-14",
             "feesClaimedUsd": 29.085727,
             "burnedUsd": 0,
             "registered": 3,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-15",
             "feesClaimedUsd": 174008.915534,
             "burnedUsd": 34825.191276,
             "registered": 1647,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-16",
             "feesClaimedUsd": 266429.46343,
             "burnedUsd": 53258.298109,
             "registered": 3061,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-17",
             "feesClaimedUsd": 512233.856852,
             "burnedUsd": 101895.972322,
             "registered": 4618,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-18",
             "feesClaimedUsd": 365395.719765,
             "burnedUsd": 73496.365495,
             "registered": 3176,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-19",
             "feesClaimedUsd": 281397.233562,
             "burnedUsd": 25717.661567,
             "registered": 1883,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-20",
             "feesClaimedUsd": 170859.129954,
             "burnedUsd": 57596.654148,
             "registered": 1413,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-21",
             "feesClaimedUsd": 90763.614615,
             "burnedUsd": 16493.029674,
             "registered": 1012,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-22",
             "feesClaimedUsd": 59118.775373,
             "burnedUsd": 13102.003693,
             "registered": 711,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-23",
             "feesClaimedUsd": 82931.092398,
             "burnedUsd": 16591.546981,
             "registered": 877,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-24",
             "feesClaimedUsd": 82997.749345,
             "burnedUsd": 27287.674881,
             "registered": 633,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-25",
             "feesClaimedUsd": 117088.193077,
             "burnedUsd": 44120.171914,
             "registered": 701,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-26",
             "feesClaimedUsd": 1766269.365016,
             "burnedUsd": 351980.11366,
             "registered": 11409,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-27",
             "feesClaimedUsd": 755047.713914,
             "burnedUsd": 147634.233583,
             "registered": 3358,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-28",
             "feesClaimedUsd": 346237.72789,
             "burnedUsd": 79992.832679,
             "registered": 1906,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-29",
             "feesClaimedUsd": 145204.273916,
             "burnedUsd": 22738.128603,
             "registered": 754,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-09-30",
             "feesClaimedUsd": 67160.869884,
             "burnedUsd": 36229.431099,
             "registered": 475,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-01",
             "feesClaimedUsd": 108750.43683,
             "burnedUsd": 27937.525118,
             "registered": 791,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-02",
             "feesClaimedUsd": 92633.361733,
             "burnedUsd": 21480.823987,
             "registered": 671,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-03",
             "feesClaimedUsd": 48873.829183,
             "burnedUsd": 10186.746079,
             "registered": 368,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-04",
             "feesClaimedUsd": 32079.66028,
             "burnedUsd": 11658.149505,
             "registered": 256,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-05",
             "feesClaimedUsd": 26552.046817,
             "burnedUsd": 6579.955889,
             "registered": 310,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-06",
             "feesClaimedUsd": 78041.920239,
             "burnedUsd": 19192.789528,
             "registered": 294,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-07",
             "feesClaimedUsd": 67127.864875,
             "burnedUsd": 16803.608923,
             "registered": 338,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-08",
             "feesClaimedUsd": 41135.245137,
             "burnedUsd": 10755.074014,
             "registered": 208,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-09",
             "feesClaimedUsd": 40065.573267,
             "burnedUsd": 10003.04686,
             "registered": 320,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-10",
             "feesClaimedUsd": 50087.574111,
             "burnedUsd": 10231.711882,
             "registered": 344,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-11",
             "feesClaimedUsd": 50285.16311,
             "burnedUsd": 7321.572591,
             "registered": 326,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-12",
             "feesClaimedUsd": 60492.826811,
             "burnedUsd": 22351.985376,
             "registered": 290,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-13",
             "feesClaimedUsd": 30448.956768,
             "burnedUsd": 7761.377431,
             "registered": 281,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-14",
             "feesClaimedUsd": 41580.747949,
             "burnedUsd": 10313.235843,
             "registered": 251,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-15",
             "feesClaimedUsd": 32106.899944,
             "burnedUsd": 4273.446605,
             "registered": 274,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-16",
             "feesClaimedUsd": 19961.267142,
             "burnedUsd": 7996.032025,
             "registered": 235,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-17",
             "feesClaimedUsd": 24514.982827,
             "burnedUsd": 6885.636013,
             "registered": 132,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-18",
             "feesClaimedUsd": 37567.395628,
             "burnedUsd": 9325.459039,
             "registered": 450,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-19",
             "feesClaimedUsd": 21538.259858,
             "burnedUsd": 5383.746974,
             "registered": 269,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-20",
             "feesClaimedUsd": 24658.685837,
             "burnedUsd": 6254.83943,
             "registered": 316,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-21",
             "feesClaimedUsd": 22235.831411,
             "burnedUsd": 5231.53504,
             "registered": 349,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-22",
             "feesClaimedUsd": 11192.332841,
             "burnedUsd": 3210.370564,
             "registered": 175,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-23",
             "feesClaimedUsd": 10748.729747,
             "burnedUsd": 2657.801941,
             "registered": 224,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-24",
             "feesClaimedUsd": 6823.503072,
             "burnedUsd": 1780.973248,
             "registered": 165,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-25",
             "feesClaimedUsd": 9084.373535,
             "burnedUsd": 2154.997413,
             "registered": 221,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-26",
             "feesClaimedUsd": 32166.509614,
             "burnedUsd": 12754.839095,
             "registered": 197,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-27",
             "feesClaimedUsd": 6150.025109,
             "burnedUsd": 773.159027,
             "registered": 169,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-28",
             "feesClaimedUsd": 11761.638366,
             "burnedUsd": 3978.424678,
             "registered": 207,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-29",
             "feesClaimedUsd": 13197.230768,
             "burnedUsd": 3336.33034,
             "registered": 279,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-30",
             "feesClaimedUsd": 5315.655376,
             "burnedUsd": 1384.704402,
             "registered": 108,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-10-31",
             "feesClaimedUsd": 4363.026747,
             "burnedUsd": 1241.836248,
             "registered": 113,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-01",
             "feesClaimedUsd": 3260.694942,
             "burnedUsd": 697.725353,
             "registered": 93,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-02",
             "feesClaimedUsd": 5575.524855,
             "burnedUsd": 1461.241819,
             "registered": 178,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-03",
             "feesClaimedUsd": 5580.597655,
             "burnedUsd": 1443.76088,
             "registered": 122,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-04",
             "feesClaimedUsd": 2627.903156,
             "burnedUsd": 659.349641,
             "registered": 90,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-05",
             "feesClaimedUsd": 1923.849745,
             "burnedUsd": 477.769568,
             "registered": 70,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-06",
             "feesClaimedUsd": 5310.342365,
             "burnedUsd": 1324.187967,
             "registered": 84,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-07",
             "feesClaimedUsd": 3228.611907,
             "burnedUsd": 741.894636,
             "registered": 52,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-08",
             "feesClaimedUsd": 50799.124623,
             "burnedUsd": 12680.568875,
             "registered": 84,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-09",
             "feesClaimedUsd": 7303.561463,
             "burnedUsd": 1813.3756,
             "registered": 123,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-10",
             "feesClaimedUsd": 7083.16286,
             "burnedUsd": 1503.998718,
             "registered": 54,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-11",
             "feesClaimedUsd": 3130.627609,
             "burnedUsd": 1086.991667,
             "registered": 36,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-12",
             "feesClaimedUsd": 2985.821866,
             "burnedUsd": 762.23592,
             "registered": 78,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-13",
             "feesClaimedUsd": 2051.487367,
             "burnedUsd": 512.230682,
             "registered": 54,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-14",
             "feesClaimedUsd": 1187.929936,
             "burnedUsd": 276.57284,
             "registered": 40,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-15",
             "feesClaimedUsd": 1252.951078,
             "burnedUsd": 326.632349,
             "registered": 35,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-16",
             "feesClaimedUsd": 1231.616713,
             "burnedUsd": 280.373743,
             "registered": 57,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-17",
             "feesClaimedUsd": 2379.443783,
             "burnedUsd": 616.816799,
             "registered": 80,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-18",
             "feesClaimedUsd": 2736.009876,
             "burnedUsd": 628.392114,
             "registered": 82,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-19",
             "feesClaimedUsd": 5234.166982,
             "burnedUsd": 1337.131545,
             "registered": 70,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-20",
             "feesClaimedUsd": 1383.907277,
             "burnedUsd": 357.461131,
             "registered": 41,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-21",
             "feesClaimedUsd": 2150.894898,
             "burnedUsd": 444.887161,
             "registered": 60,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-22",
             "feesClaimedUsd": 1278.908362,
             "burnedUsd": 263.888977,
             "registered": 43,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-23",
             "feesClaimedUsd": 1558.513371,
             "burnedUsd": 469.597131,
             "registered": 36,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-24",
             "feesClaimedUsd": 1002.029096,
             "burnedUsd": 241.674253,
             "registered": 42,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-25",
             "feesClaimedUsd": 6608.006686,
             "burnedUsd": 1634.44977,
             "registered": 90,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-26",
             "feesClaimedUsd": 1151.321418,
             "burnedUsd": 286.947907,
             "registered": 32,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-27",
             "feesClaimedUsd": 748.336055,
             "burnedUsd": 596.078051,
             "registered": 33,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-28",
             "feesClaimedUsd": 889.821027,
             "burnedUsd": 241.841015,
             "registered": 57,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-29",
             "feesClaimedUsd": 3981.00815,
             "burnedUsd": 994.379003,
             "registered": 49,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-11-30",
             "feesClaimedUsd": 964.474299,
             "burnedUsd": 227.884374,
             "registered": 27,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-01",
             "feesClaimedUsd": 5137.482269,
             "burnedUsd": 1277.89838,
             "registered": 78,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-02",
             "feesClaimedUsd": 2485.175992,
             "burnedUsd": 638.459066,
             "registered": 53,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-03",
             "feesClaimedUsd": 992.4894,
             "burnedUsd": 241.188621,
             "registered": 41,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-04",
             "feesClaimedUsd": 6381.000648,
             "burnedUsd": 1561.808124,
             "registered": 50,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-05",
             "feesClaimedUsd": 934.451278,
             "burnedUsd": 259.683465,
             "registered": 45,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-06",
             "feesClaimedUsd": 710.319437,
             "burnedUsd": 193.293445,
             "registered": 30,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-07",
             "feesClaimedUsd": 958.015933,
             "burnedUsd": 233.020241,
             "registered": 24,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-08",
             "feesClaimedUsd": 1248.207478,
             "burnedUsd": 294.869731,
             "registered": 29,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-09",
             "feesClaimedUsd": 620.818968,
             "burnedUsd": 170.619734,
             "registered": 15,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-10",
             "feesClaimedUsd": 589.506162,
             "burnedUsd": 120.828657,
             "registered": 38,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-11",
             "feesClaimedUsd": 2048.178564,
             "burnedUsd": 447.012762,
             "registered": 55,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-12",
             "feesClaimedUsd": 737.93914,
             "burnedUsd": 279.916644,
             "registered": 30,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-13",
             "feesClaimedUsd": 900.842823,
             "burnedUsd": 209.014199,
             "registered": 32,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-14",
             "feesClaimedUsd": 3447.048366,
             "burnedUsd": 847.187652,
             "registered": 85,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-15",
             "feesClaimedUsd": 1197.803106,
             "burnedUsd": 318.184887,
             "registered": 60,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-16",
             "feesClaimedUsd": 1241.56455,
             "burnedUsd": 302.490178,
             "registered": 85,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-17",
             "feesClaimedUsd": 5570.495843,
             "burnedUsd": 151.209904,
             "registered": 92,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "asOf": "2026-12-18T19:50:09.963Z"
           },
           {
             "day": "2026-12-18",
-            "feesClaimedUsd": 3738.867177,
-            "burnedUsd": 2185.423662,
-            "registered": 8,
-            "asOf": "2026-12-18T15:17:15.372Z"
+            "feesClaimedUsd": 4299.648008,
+            "burnedUsd": 2310.292101,
+            "registered": 13,
+            "asOf": "2026-12-18T19:50:09.963Z"
           }
         ],
         "transactions": [
+          {
+            "id": "3roMkMSUYQzWBD4FGLHbCJtto12MLkwUMwhksnxct8iyrKsPKaTEzQcsuTERA26Unj3w7fTAEzXe1ZkoiSGVCwkR",
+            "status": "burned",
+            "swap": "3roMkMSUYQzWBD4FGLHbCJtto12MLkwUMwhksnxct8iyrKsPKaTEzQcsuTERA26Unj3w7fTAEzXe1ZkoiSGVCwkR",
+            "burn": "2fcydMJSqm8ZFeVuGVgUZJP9vv9QbKTexuiFnU3WzkTTU3jaUTd61q2T4NAgyijUY5YybrFXUZT1fxzoiYKW5W1A",
+            "boughtAt": "2026-12-18T19:02:00.000Z",
+            "burnedAt": "2026-12-18T19:02:00.000Z",
+            "solSpent": 0.9852,
+            "usdSpent": 56.91,
+            "tokensBought": 57500,
+            "tokensBurned": 57500,
+            "amountPrecision": "website-rounded",
+            "sourceUrl": "https://usepaid.app/analytics"
+          },
+          {
+            "id": "2xCbmN1g6bgSxfVjexrSFaXPTGrtjijeMbfSCh5LYPph8sVHTFNuV3ZhAfmgdAJKgeqoFhprWQcH4MBY7arFKTph",
+            "status": "burned",
+            "swap": "2xCbmN1g6bgSxfVjexrSFaXPTGrtjijeMbfSCh5LYPph8sVHTFNuV3ZhAfmgdAJKgeqoFhprWQcH4MBY7arFKTph",
+            "burn": "2cS4CUZFifx1u9fQbW7ajMdUraDQRYpeDc9wU5DkoLATzz4DUZFNc9kmmuQxoEqQwosn68dyK9YXrPyAqa6X43Y6",
+            "boughtAt": "2026-12-18T16:27:00.000Z",
+            "burnedAt": "2026-12-18T16:28:00.000Z",
+            "solSpent": 0.6217,
+            "usdSpent": 35.18,
+            "tokensBought": 36800,
+            "tokensBurned": 36800,
+            "amountPrecision": "website-rounded",
+            "sourceUrl": "https://usepaid.app/analytics"
+          },
+          {
+            "id": "zc7VCXtfn1BNxqa1J9CxJsLqTGFxUoDgZgwjFyY7dFbvGwm74sQ5BQzavaxJNJ7TRVVRpJfM3xAsU549u5aCmjH",
+            "status": "burned",
+            "swap": "zc7VCXtfn1BNxqa1J9CxJsLqTGFxUoDgZgwjFyY7dFbvGwm74sQ5BQzavaxJNJ7TRVVRpJfM3xAsU549u5aCmjH",
+            "burn": "4K8xF8mk1VE4RTQBju8VTBsHtLuMLtMXY3ByFNriQ31Txqo42uJZZDfoCTENAtdQaq5orTa2BV5KBK4F35ygGEFy",
+            "boughtAt": "2026-12-18T15:27:00.000Z",
+            "burnedAt": "2026-12-18T15:27:00.000Z",
+            "solSpent": 0.5859,
+            "usdSpent": 32.78,
+            "tokensBought": 33400,
+            "tokensBurned": 33400,
+            "amountPrecision": "website-rounded",
+            "sourceUrl": "https://usepaid.app/analytics"
+          },
           {
             "id": "5rcUNxCJNZ9uMYAv1SCukAGXG9FbPPxemX6wE4Yej3MM3m7KTpQ3TZNZ9PVwERuhpuZJddiSCLaMwoXfMWwCpEAU",
             "status": "burned",
@@ -2640,48 +2757,6 @@
             "tokensBurned": 50400,
             "amountPrecision": "website-rounded",
             "sourceUrl": "https://usepaid.app/analytics"
-          },
-          {
-            "id": "4wvgvzmxRFRQxVVN23ibYo39dFjGQznnS2W51efDLFRACMYV7gEViMqeigzdD6H1MatcHWJnTmWPD6BFTUj2V8xj",
-            "status": "burned",
-            "swap": "4wvgvzmxRFRQxVVN23ibYo39dFjGQznnS2W51efDLFRACMYV7gEViMqeigzdD6H1MatcHWJnTmWPD6BFTUj2V8xj",
-            "burn": "4XXR2ewT16Qds4WqeRTMHyVdxAeSTUNhWWtDVis78JmxbLXpfYSUy4mv4URCi9XhXNp7AHSRQafLbJam7f23biCp",
-            "boughtAt": "2026-12-13T10:05:00.000Z",
-            "burnedAt": "2026-12-13T10:05:00.000Z",
-            "solSpent": 0.4508,
-            "usdSpent": 26.14,
-            "tokensBought": 24600,
-            "tokensBurned": 24600,
-            "amountPrecision": "website-rounded",
-            "sourceUrl": "https://usepaid.app/analytics"
-          },
-          {
-            "id": "2ZxdwB9259SpcQPUzg8ZpQ8NBRXxHGKxTikuZgSkQZHZBrhiewzN6P94mcXUYYwHu2QHpbNpiQkhwu9GbjrDgy1p",
-            "status": "burned",
-            "swap": "2ZxdwB9259SpcQPUzg8ZpQ8NBRXxHGKxTikuZgSkQZHZBrhiewzN6P94mcXUYYwHu2QHpbNpiQkhwu9GbjrDgy1p",
-            "burn": "5hsazagULANQ76YWZUXrNwmKNbwMZWoxC1bYcwJY4Mq2uFsRuTQEESfoQ43muGZBcXc6v2kyjy95jZowUh3ZPvwh",
-            "boughtAt": "2026-12-13T05:05:00.000Z",
-            "burnedAt": "2026-12-13T05:05:00.000Z",
-            "solSpent": 0.4825,
-            "usdSpent": 28.13,
-            "tokensBought": 26900,
-            "tokensBurned": 26900,
-            "amountPrecision": "website-rounded",
-            "sourceUrl": "https://usepaid.app/analytics"
-          },
-          {
-            "id": "5w7SvWhbZFXVFh8LfrKx2xjMUN2dtLLft9jdcXqPtcfQuk6eoSFvHmASTPzYY9bsemr3txKba1CpuAnYnX88TDVf",
-            "status": "burned",
-            "swap": "5w7SvWhbZFXVFh8LfrKx2xjMUN2dtLLft9jdcXqPtcfQuk6eoSFvHmASTPzYY9bsemr3txKba1CpuAnYnX88TDVf",
-            "burn": "2PHTAJgg8xtpDiuVb4uuB5Swm3DB3ggeZAxbsEEahEMDMtCzoV9tegMRtNwaUkxFgb2Dkg4ntaxHYwrtT75oUYoi",
-            "boughtAt": "2026-12-12T23:05:00.000Z",
-            "burnedAt": "2026-12-12T23:05:00.000Z",
-            "solSpent": 0.4711,
-            "usdSpent": 27.01,
-            "tokensBought": 26600,
-            "tokensBurned": 26600,
-            "amountPrecision": "website-rounded",
-            "sourceUrl": "https://usepaid.app/analytics"
           }
         ],
         "countMethod": "官网 Tokens registered：包含新发行及后来接入的代币，无法单独核实通过 UsePaid 发行的数量。",
@@ -2690,7 +2765,7 @@
     },
     "volume": {
       "ok": true,
-      "checkedAt": "2026-12-18T15:17:39.497Z",
+      "checkedAt": "2026-12-18T19:51:22.141Z",
       "url": "https://usepaid.app/api/analytics/volume",
       "data": {
         "sourceUrl": "https://usepaid.app/api/analytics/volume",
@@ -3147,798 +3222,798 @@
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 1,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-08-28",
         "feesClaimedUsd": 24.095934,
         "burnedUsd": 0,
         "registered": 5,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-08-29",
         "feesClaimedUsd": 1.415509,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-08-30",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-08-31",
         "feesClaimedUsd": 1.671825,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-01",
         "feesClaimedUsd": 36.574748,
         "burnedUsd": 0,
         "registered": 3,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-02",
         "feesClaimedUsd": 15.309854,
         "burnedUsd": 0,
         "registered": 3,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-03",
         "feesClaimedUsd": 20.391468,
         "burnedUsd": 0,
         "registered": 9,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-04",
         "feesClaimedUsd": 0.874345,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-05",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-06",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-07",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-08",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-09",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-10",
         "feesClaimedUsd": 18.09303,
         "burnedUsd": 0,
         "registered": 2,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-11",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-12",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-13",
         "feesClaimedUsd": 0,
         "burnedUsd": 0,
         "registered": 0,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-14",
         "feesClaimedUsd": 29.085727,
         "burnedUsd": 0,
         "registered": 3,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-15",
         "feesClaimedUsd": 174008.915534,
         "burnedUsd": 34825.191276,
         "registered": 1647,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-16",
         "feesClaimedUsd": 266429.46343,
         "burnedUsd": 53258.298109,
         "registered": 3061,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-17",
         "feesClaimedUsd": 512233.856852,
         "burnedUsd": 101895.972322,
         "registered": 4618,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-18",
         "feesClaimedUsd": 365395.719765,
         "burnedUsd": 73496.365495,
         "registered": 3176,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-19",
         "feesClaimedUsd": 281397.233562,
         "burnedUsd": 25717.661567,
         "registered": 1883,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-20",
         "feesClaimedUsd": 170859.129954,
         "burnedUsd": 57596.654148,
         "registered": 1413,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-21",
         "feesClaimedUsd": 90763.614615,
         "burnedUsd": 16493.029674,
         "registered": 1012,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-22",
         "feesClaimedUsd": 59118.775373,
         "burnedUsd": 13102.003693,
         "registered": 711,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-23",
         "feesClaimedUsd": 82931.092398,
         "burnedUsd": 16591.546981,
         "registered": 877,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-24",
         "feesClaimedUsd": 82997.749345,
         "burnedUsd": 27287.674881,
         "registered": 633,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-25",
         "feesClaimedUsd": 117088.193077,
         "burnedUsd": 44120.171914,
         "registered": 701,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-26",
         "feesClaimedUsd": 1766269.365016,
         "burnedUsd": 351980.11366,
         "registered": 11409,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-27",
         "feesClaimedUsd": 755047.713914,
         "burnedUsd": 147634.233583,
         "registered": 3358,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-28",
         "feesClaimedUsd": 346237.72789,
         "burnedUsd": 79992.832679,
         "registered": 1906,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-29",
         "feesClaimedUsd": 145204.273916,
         "burnedUsd": 22738.128603,
         "registered": 754,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-09-30",
         "feesClaimedUsd": 67160.869884,
         "burnedUsd": 36229.431099,
         "registered": 475,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-01",
         "feesClaimedUsd": 108750.43683,
         "burnedUsd": 27937.525118,
         "registered": 791,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-02",
         "feesClaimedUsd": 92633.361733,
         "burnedUsd": 21480.823987,
         "registered": 671,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-03",
         "feesClaimedUsd": 48873.829183,
         "burnedUsd": 10186.746079,
         "registered": 368,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-04",
         "feesClaimedUsd": 32079.66028,
         "burnedUsd": 11658.149505,
         "registered": 256,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-05",
         "feesClaimedUsd": 26552.046817,
         "burnedUsd": 6579.955889,
         "registered": 310,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-06",
         "feesClaimedUsd": 78041.920239,
         "burnedUsd": 19192.789528,
         "registered": 294,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-07",
         "feesClaimedUsd": 67127.864875,
         "burnedUsd": 16803.608923,
         "registered": 338,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-08",
         "feesClaimedUsd": 41135.245137,
         "burnedUsd": 10755.074014,
         "registered": 208,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-09",
         "feesClaimedUsd": 40065.573267,
         "burnedUsd": 10003.04686,
         "registered": 320,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-10",
         "feesClaimedUsd": 50087.574111,
         "burnedUsd": 10231.711882,
         "registered": 344,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-11",
         "feesClaimedUsd": 50285.16311,
         "burnedUsd": 7321.572591,
         "registered": 326,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-12",
         "feesClaimedUsd": 60492.826811,
         "burnedUsd": 22351.985376,
         "registered": 290,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-13",
         "feesClaimedUsd": 30448.956768,
         "burnedUsd": 7761.377431,
         "registered": 281,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-14",
         "feesClaimedUsd": 41580.747949,
         "burnedUsd": 10313.235843,
         "registered": 251,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-15",
         "feesClaimedUsd": 32106.899944,
         "burnedUsd": 4273.446605,
         "registered": 274,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-16",
         "feesClaimedUsd": 19961.267142,
         "burnedUsd": 7996.032025,
         "registered": 235,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-17",
         "feesClaimedUsd": 24514.982827,
         "burnedUsd": 6885.636013,
         "registered": 132,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-18",
         "feesClaimedUsd": 37567.395628,
         "burnedUsd": 9325.459039,
         "registered": 450,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-19",
         "feesClaimedUsd": 21538.259858,
         "burnedUsd": 5383.746974,
         "registered": 269,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-20",
         "feesClaimedUsd": 24658.685837,
         "burnedUsd": 6254.83943,
         "registered": 316,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-21",
         "feesClaimedUsd": 22235.831411,
         "burnedUsd": 5231.53504,
         "registered": 349,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-22",
         "feesClaimedUsd": 11192.332841,
         "burnedUsd": 3210.370564,
         "registered": 175,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-23",
         "feesClaimedUsd": 10748.729747,
         "burnedUsd": 2657.801941,
         "registered": 224,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-24",
         "feesClaimedUsd": 6823.503072,
         "burnedUsd": 1780.973248,
         "registered": 165,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-25",
         "feesClaimedUsd": 9084.373535,
         "burnedUsd": 2154.997413,
         "registered": 221,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-26",
         "feesClaimedUsd": 32166.509614,
         "burnedUsd": 12754.839095,
         "registered": 197,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-27",
         "feesClaimedUsd": 6150.025109,
         "burnedUsd": 773.159027,
         "registered": 169,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-28",
         "feesClaimedUsd": 11761.638366,
         "burnedUsd": 3978.424678,
         "registered": 207,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-29",
         "feesClaimedUsd": 13197.230768,
         "burnedUsd": 3336.33034,
         "registered": 279,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-30",
         "feesClaimedUsd": 5315.655376,
         "burnedUsd": 1384.704402,
         "registered": 108,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-10-31",
         "feesClaimedUsd": 4363.026747,
         "burnedUsd": 1241.836248,
         "registered": 113,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-01",
         "feesClaimedUsd": 3260.694942,
         "burnedUsd": 697.725353,
         "registered": 93,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-02",
         "feesClaimedUsd": 5575.524855,
         "burnedUsd": 1461.241819,
         "registered": 178,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-03",
         "feesClaimedUsd": 5580.597655,
         "burnedUsd": 1443.76088,
         "registered": 122,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-04",
         "feesClaimedUsd": 2627.903156,
         "burnedUsd": 659.349641,
         "registered": 90,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-05",
         "feesClaimedUsd": 1923.849745,
         "burnedUsd": 477.769568,
         "registered": 70,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-06",
         "feesClaimedUsd": 5310.342365,
         "burnedUsd": 1324.187967,
         "registered": 84,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-07",
         "feesClaimedUsd": 3228.611907,
         "burnedUsd": 741.894636,
         "registered": 52,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-08",
         "feesClaimedUsd": 50799.124623,
         "burnedUsd": 12680.568875,
         "registered": 84,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-09",
         "feesClaimedUsd": 7303.561463,
         "burnedUsd": 1813.3756,
         "registered": 123,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-10",
         "feesClaimedUsd": 7083.16286,
         "burnedUsd": 1503.998718,
         "registered": 54,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-11",
         "feesClaimedUsd": 3130.627609,
         "burnedUsd": 1086.991667,
         "registered": 36,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-12",
         "feesClaimedUsd": 2985.821866,
         "burnedUsd": 762.23592,
         "registered": 78,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-13",
         "feesClaimedUsd": 2051.487367,
         "burnedUsd": 512.230682,
         "registered": 54,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-14",
         "feesClaimedUsd": 1187.929936,
         "burnedUsd": 276.57284,
         "registered": 40,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-15",
         "feesClaimedUsd": 1252.951078,
         "burnedUsd": 326.632349,
         "registered": 35,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-16",
         "feesClaimedUsd": 1231.616713,
         "burnedUsd": 280.373743,
         "registered": 57,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-17",
         "feesClaimedUsd": 2379.443783,
         "burnedUsd": 616.816799,
         "registered": 80,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-18",
         "feesClaimedUsd": 2736.009876,
         "burnedUsd": 628.392114,
         "registered": 82,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-19",
         "feesClaimedUsd": 5234.166982,
         "burnedUsd": 1337.131545,
         "registered": 70,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-20",
         "feesClaimedUsd": 1383.907277,
         "burnedUsd": 357.461131,
         "registered": 41,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-21",
         "feesClaimedUsd": 2150.894898,
         "burnedUsd": 444.887161,
         "registered": 60,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-22",
         "feesClaimedUsd": 1278.908362,
         "burnedUsd": 263.888977,
         "registered": 43,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-23",
         "feesClaimedUsd": 1558.513371,
         "burnedUsd": 469.597131,
         "registered": 36,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-24",
         "feesClaimedUsd": 1002.029096,
         "burnedUsd": 241.674253,
         "registered": 42,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-25",
         "feesClaimedUsd": 6608.006686,
         "burnedUsd": 1634.44977,
         "registered": 90,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-26",
         "feesClaimedUsd": 1151.321418,
         "burnedUsd": 286.947907,
         "registered": 32,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-27",
         "feesClaimedUsd": 748.336055,
         "burnedUsd": 596.078051,
         "registered": 33,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-28",
         "feesClaimedUsd": 889.821027,
         "burnedUsd": 241.841015,
         "registered": 57,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-29",
         "feesClaimedUsd": 3981.00815,
         "burnedUsd": 994.379003,
         "registered": 49,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-11-30",
         "feesClaimedUsd": 964.474299,
         "burnedUsd": 227.884374,
         "registered": 27,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-01",
         "feesClaimedUsd": 5137.482269,
         "burnedUsd": 1277.89838,
         "registered": 78,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-02",
         "feesClaimedUsd": 2485.175992,
         "burnedUsd": 638.459066,
         "registered": 53,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-03",
         "feesClaimedUsd": 992.4894,
         "burnedUsd": 241.188621,
         "registered": 41,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-04",
         "feesClaimedUsd": 6381.000648,
         "burnedUsd": 1561.808124,
         "registered": 50,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-05",
         "feesClaimedUsd": 934.451278,
         "burnedUsd": 259.683465,
         "registered": 45,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-06",
         "feesClaimedUsd": 710.319437,
         "burnedUsd": 193.293445,
         "registered": 30,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-07",
         "feesClaimedUsd": 958.015933,
         "burnedUsd": 233.020241,
         "registered": 24,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-08",
         "feesClaimedUsd": 1248.207478,
         "burnedUsd": 294.869731,
         "registered": 29,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-09",
         "feesClaimedUsd": 620.818968,
         "burnedUsd": 170.619734,
         "registered": 15,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-10",
         "feesClaimedUsd": 589.506162,
         "burnedUsd": 120.828657,
         "registered": 38,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-11",
         "feesClaimedUsd": 2048.178564,
         "burnedUsd": 447.012762,
         "registered": 55,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-12",
         "feesClaimedUsd": 737.93914,
         "burnedUsd": 279.916644,
         "registered": 30,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-13",
         "feesClaimedUsd": 900.842823,
         "burnedUsd": 209.014199,
         "registered": 32,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-14",
         "feesClaimedUsd": 3447.048366,
         "burnedUsd": 847.187652,
         "registered": 85,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-15",
         "feesClaimedUsd": 1197.803106,
         "burnedUsd": 318.184887,
         "registered": 60,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-16",
         "feesClaimedUsd": 1241.56455,
         "burnedUsd": 302.490178,
         "registered": 85,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-17",
         "feesClaimedUsd": 5570.495843,
         "burnedUsd": 151.209904,
         "registered": 92,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "asOf": "2026-12-18T19:50:09.963Z"
       },
       {
         "day": "2026-12-18",
-        "feesClaimedUsd": 3738.867177,
-        "burnedUsd": 2185.423662,
-        "registered": 8,
-        "asOf": "2026-12-18T15:17:15.372Z"
+        "feesClaimedUsd": 4299.648008,
+        "burnedUsd": 2310.292101,
+        "registered": 13,
+        "asOf": "2026-12-18T19:50:09.963Z"
       }
     ],
     "transactions": [
@@ -5899,6 +5974,20 @@
         "usdSpent": 34.76,
         "tokensBought": 12800,
         "tokensBurned": 12800,
+        "amountPrecision": "website-rounded",
+        "sourceUrl": "https://usepaid.app/analytics"
+      },
+      {
+        "id": "2xCbmN1g6bgSxfVjexrSFaXPTGrtjijeMbfSCh5LYPph8sVHTFNuV3ZhAfmgdAJKgeqoFhprWQcH4MBY7arFKTph",
+        "status": "burned",
+        "swap": "2xCbmN1g6bgSxfVjexrSFaXPTGrtjijeMbfSCh5LYPph8sVHTFNuV3ZhAfmgdAJKgeqoFhprWQcH4MBY7arFKTph",
+        "burn": "2cS4CUZFifx1u9fQbW7ajMdUraDQRYpeDc9wU5DkoLATzz4DUZFNc9kmmuQxoEqQwosn68dyK9YXrPyAqa6X43Y6",
+        "boughtAt": "2026-12-18T16:27:00.000Z",
+        "burnedAt": "2026-12-18T16:28:00.000Z",
+        "solSpent": 0.6217,
+        "usdSpent": 35.18,
+        "tokensBought": 36800,
+        "tokensBurned": 36800,
         "amountPrecision": "website-rounded",
         "sourceUrl": "https://usepaid.app/analytics"
       },
@@ -7873,6 +7962,20 @@
         "usdSpent": 2057.35,
         "tokensBought": 583000,
         "tokensBurned": 583000,
+        "amountPrecision": "website-rounded",
+        "sourceUrl": "https://usepaid.app/analytics"
+      },
+      {
+        "id": "3roMkMSUYQzWBD4FGLHbCJtto12MLkwUMwhksnxct8iyrKsPKaTEzQcsuTERA26Unj3w7fTAEzXe1ZkoiSGVCwkR",
+        "status": "burned",
+        "swap": "3roMkMSUYQzWBD4FGLHbCJtto12MLkwUMwhksnxct8iyrKsPKaTEzQcsuTERA26Unj3w7fTAEzXe1ZkoiSGVCwkR",
+        "burn": "2fcydMJSqm8ZFeVuGVgUZJP9vv9QbKTexuiFnU3WzkTTU3jaUTd61q2T4NAgyijUY5YybrFXUZT1fxzoiYKW5W1A",
+        "boughtAt": "2026-12-18T19:02:00.000Z",
+        "burnedAt": "2026-12-18T19:02:00.000Z",
+        "solSpent": 0.9852,
+        "usdSpent": 56.91,
+        "tokensBought": 57500,
+        "tokensBurned": 57500,
         "amountPrecision": "website-rounded",
         "sourceUrl": "https://usepaid.app/analytics"
       },
@@ -15955,6 +16058,20 @@
         "sourceUrl": "https://usepaid.app/analytics"
       },
       {
+        "id": "zc7VCXtfn1BNxqa1J9CxJsLqTGFxUoDgZgwjFyY7dFbvGwm74sQ5BQzavaxJNJ7TRVVRpJfM3xAsU549u5aCmjH",
+        "status": "burned",
+        "swap": "zc7VCXtfn1BNxqa1J9CxJsLqTGFxUoDgZgwjFyY7dFbvGwm74sQ5BQzavaxJNJ7TRVVRpJfM3xAsU549u5aCmjH",
+        "burn": "4K8xF8mk1VE4RTQBju8VTBsHtLuMLtMXY3ByFNriQ31Txqo42uJZZDfoCTENAtdQaq5orTa2BV5KBK4F35ygGEFy",
+        "boughtAt": "2026-12-18T15:27:00.000Z",
+        "burnedAt": "2026-12-18T15:27:00.000Z",
+        "solSpent": 0.5859,
+        "usdSpent": 32.78,
+        "tokensBought": 33400,
+        "tokensBurned": 33400,
+        "amountPrecision": "website-rounded",
+        "sourceUrl": "https://usepaid.app/analytics"
+      },
+      {
         "id": "zh3ziS4uCnygz7Vu2AfSCZrhFFACSMaqACyHgTGLoh8pnp9Ev8yfnnWEJW7o7Xi7G7bwG7Yyh1Yjw2nUsdkRxwX",
         "status": "burned",
         "swap": "zh3ziS4uCnygz7Vu2AfSCZrhFFACSMaqACyHgTGLoh8pnp9Ev8yfnnWEJW7o7Xi7G7bwG7Yyh1Yjw2nUsdkRxwX",
@@ -16607,38 +16724,38 @@
       },
       {
         "day": "2026-12-18",
-        "buyCount": 10,
-        "burnCount": 10,
-        "buyUsd": 2185.43,
-        "buySol": 39.28,
-        "tokensBought": 2441500,
-        "tokensBurned": 2441500
+        "buyCount": 13,
+        "burnCount": 13,
+        "buyUsd": 2310.3,
+        "buySol": 41.47280000000001,
+        "tokensBought": 2569200,
+        "tokensBurned": 2569200
       }
     ],
-    "checkedAt": "2026-12-18T15:17:41.261Z"
+    "checkedAt": "2026-12-18T19:51:24.557Z"
   },
   "social": {
-    "checkedAt": "2026-12-18T15:17:39.498Z",
+    "checkedAt": "2026-12-18T19:51:22.142Z",
     "sources": [
       {
         "id": "news",
         "name": "Google News · UsePaid",
         "ok": true,
-        "checkedAt": "2026-12-18T15:17:39.498Z",
+        "checkedAt": "2026-12-18T19:51:22.142Z",
         "url": "https://news.google.com/rss/search?q=UsePaid&hl=en-US&gl=US&ceid=US:en"
       },
       {
         "id": "protos",
         "name": "Protos · UsePaid",
         "ok": true,
-        "checkedAt": "2026-12-18T15:17:39.498Z",
+        "checkedAt": "2026-12-18T19:51:22.142Z",
         "url": "https://protos.com/tag/usepaid/feed/"
       },
       {
         "id": "x",
         "name": "X recent search",
         "ok": false,
-        "checkedAt": "2026-12-18T15:17:39.498Z",
+        "checkedAt": "2026-12-18T19:51:22.142Z",
         "error": "未配置 X_BEARER_TOKEN；当前提供历史原帖、外部报道及官方账号入口。"
       }
     ],
@@ -17614,44 +17731,12 @@
   },
   "candles": {
     "ok": true,
-    "checkedAt": "2026-12-18T15:17:41.269Z",
+    "checkedAt": "2026-12-18T19:51:24.565Z",
     "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA/ohlcv/hour?aggregate=1&limit=168&currency=usd&token=98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
     "data": [
       {
-        "time": 1796997600,
-        "open": 0.0009309490645930521,
-        "high": 0.0009535741607927689,
-        "low": 0.0009095153465356474,
-        "close": 0.0009154321385391874,
-        "volume": 4595.570972585881
-      },
-      {
-        "time": 1797001200,
-        "open": 0.0009154321385391874,
-        "high": 0.0009553426720180656,
-        "low": 0.0009154321385391874,
-        "close": 0.0009553426720180656,
-        "volume": 1022.1319982207864
-      },
-      {
-        "time": 1797004800,
-        "open": 0.0009553426720180656,
-        "high": 0.000979408353986722,
-        "low": 0.0009553426720180656,
-        "close": 0.000979408353986722,
-        "volume": 1003.9410834828898
-      },
-      {
-        "time": 1797008400,
-        "open": 0.000979408353986722,
-        "high": 0.000979408353986722,
-        "low": 0.0009716131856429986,
-        "close": 0.0009716131856429986,
-        "volume": 42.80184568143692
-      },
-      {
         "time": 1797012000,
-        "open": 0.0009716131856429986,
+        "open": 0.0009805752952425928,
         "high": 0.0009805752952425928,
         "low": 0.0009680205609654624,
         "close": 0.0009777580031887182,
@@ -18956,10 +19041,42 @@
       {
         "time": 1797606000,
         "open": 0.0009713176807995786,
-        "high": 0.000971653982318818,
-        "low": 0.0009713176807995786,
-        "close": 0.000971653982318818,
-        "volume": 3.1319320975656435
+        "high": 0.000980909027833063,
+        "low": 0.0009687429348711485,
+        "close": 0.000980909027833063,
+        "volume": 125.07418613296979
+      },
+      {
+        "time": 1797609600,
+        "open": 0.000980909027833063,
+        "high": 0.000980909027833063,
+        "low": 0.000944154595720187,
+        "close": 0.0009592539243015456,
+        "volume": 1265.977603250053
+      },
+      {
+        "time": 1797613200,
+        "open": 0.0009592539243015456,
+        "high": 0.0009720186078365931,
+        "low": 0.0009526052451206326,
+        "close": 0.0009526052451206326,
+        "volume": 1488.4736917288126
+      },
+      {
+        "time": 1797616800,
+        "open": 0.0009526052451206326,
+        "high": 0.0009854360127522944,
+        "low": 0.0009493077683916396,
+        "close": 0.0009854360127522944,
+        "volume": 1077.1931607953788
+      },
+      {
+        "time": 1797620400,
+        "open": 0.0009854360127522944,
+        "high": 0.0009854360127522944,
+        "low": 0.0009613268785560662,
+        "close": 0.000962014282783118,
+        "volume": 1673.1916738677032
       }
     ],
     "error": null
@@ -20777,6 +20894,13 @@
       "liquidity": 164186.03,
       "volume24h": 49878.48,
       "pool": "6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA"
+    },
+    {
+      "time": "2026-12-18T19:51:24.557Z",
+      "price": 0.0009664,
+      "liquidity": 166743.6,
+      "volume24h": 48898.96,
+      "pool": "6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA"
     }
   ],
   "events": [
@@ -21371,7 +21495,7 @@
     "drop24hPercent": 20,
     "historyLimit": 2880,
     "eventLimit": 300,
-    "runUrl": "https://github.com/keithprayer/usePaid/actions/runs/50324664265",
+    "runUrl": "https://github.com/keithprayer/usePaid/actions/runs/50375707996",
     "mode": "github-actions",
     "thresholdEvaluation": "evaluated"
   }
