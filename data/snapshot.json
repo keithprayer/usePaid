@@ -1,10 +1,10 @@
 {
   "version": 3,
   "mint": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
-  "generatedAt": "2026-12-29T12:20:39.214Z",
+  "generatedAt": "2026-12-29T20:14:28.578Z",
   "market": {
     "ok": true,
-    "checkedAt": "2026-12-29T12:20:36.848Z",
+    "checkedAt": "2026-12-29T20:14:25.972Z",
     "url": "https://api.dexscreener.com/token-pairs/v1/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
     "pairs": [
       {
@@ -22,48 +22,48 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001471",
-        "priceUsd": "0.0008740",
+        "priceNative": "0.00001425",
+        "priceUsd": "0.0008378",
         "txns": {
           "m5": {
             "buys": 0,
             "sells": 0
           },
           "h1": {
-            "buys": 3,
-            "sells": 1
+            "buys": 2,
+            "sells": 3
           },
           "h6": {
-            "buys": 8,
-            "sells": 12
+            "buys": 14,
+            "sells": 14
           },
           "h24": {
-            "buys": 75,
-            "sells": 50
+            "buys": 74,
+            "sells": 52
           }
         },
         "volume": {
-          "h24": 5339.59,
-          "h6": 392.1,
-          "h1": 63.31
+          "h24": 6614.47,
+          "h6": 1773.56,
+          "h1": 81.38
         },
         "priceChange": {
-          "h1": 2.09,
-          "h6": 0.52,
-          "h24": -1.36
+          "h1": -1.51,
+          "h6": -4.08,
+          "h24": -5.91
         },
         "liquidity": {
-          "base": 93044694,
-          "quote": 1339.8397,
-          "usd": 160901.85
+          "base": 93695637,
+          "quote": 1330.5253,
+          "usd": 156713.17
         },
-        "fdv": 688175,
-        "marketCap": 688175,
+        "fdv": 659621,
+        "marketCap": 659621,
         "pairCreatedAt": 1789500144000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -96,46 +96,46 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001628",
-        "priceUsd": "0.0009688",
+        "priceNative": "0.00001427",
+        "priceUsd": "0.0008393",
         "txns": {
           "m5": {
             "buys": 0,
             "sells": 0
           },
           "h1": {
-            "buys": 1,
+            "buys": 0,
             "sells": 0
           },
           "h6": {
-            "buys": 1,
-            "sells": 2
+            "buys": 0,
+            "sells": 9
           },
           "h24": {
-            "buys": 14,
-            "sells": 24
+            "buys": 13,
+            "sells": 18
           }
         },
         "volume": {
-          "h24": 225.74
+          "h24": 160.77,
+          "h6": 22.22
         },
         "priceChange": {
-          "h1": 36.1,
-          "h6": 11.77,
-          "h24": 9.27
+          "h6": -3.8,
+          "h24": -3.19
         },
         "liquidity": {
-          "base": 8232383,
-          "quote": 61.05341,
-          "usd": 11608.36
+          "base": 8283763,
+          "quote": 60.317,
+          "usd": 10498.89
         },
-        "fdv": 964171,
-        "marketCap": 964171,
+        "fdv": 835246,
+        "marketCap": 835246,
         "pairCreatedAt": 1789508239000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -168,8 +168,8 @@
           "name": "USD Coin",
           "symbol": "USDC"
         },
-        "priceNative": "0.0008712",
-        "priceUsd": "0.0008712",
+        "priceNative": "0.0008473",
+        "priceUsd": "0.0008473",
         "txns": {
           "m5": {
             "buys": 0,
@@ -180,32 +180,34 @@
             "sells": 0
           },
           "h6": {
-            "buys": 0,
-            "sells": 0
+            "buys": 1,
+            "sells": 3
           },
           "h24": {
-            "buys": 15,
-            "sells": 6
+            "buys": 16,
+            "sells": 7
           }
         },
         "volume": {
-          "h24": 531.18
+          "h24": 665.82,
+          "h6": 109.45
         },
         "priceChange": {
-          "h24": -2.46
+          "h6": -1.24,
+          "h24": -4.71
         },
         "liquidity": {
-          "base": 7273106,
-          "quote": 2872.6628,
-          "usd": 9209.45
+          "base": 7477130,
+          "quote": 2685.711,
+          "usd": 9021.24
         },
-        "fdv": 867018,
-        "marketCap": 867018,
+        "fdv": 843193,
+        "marketCap": 843193,
         "pairCreatedAt": 1791880520000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -238,48 +240,50 @@
           "name": "USD Coin",
           "symbol": "USDC"
         },
-        "priceNative": "0.0008705",
-        "priceUsd": "0.0008705",
+        "priceNative": "0.0008468",
+        "priceUsd": "0.0008468",
         "txns": {
           "m5": {
-            "buys": 0,
-            "sells": 0
+            "buys": 3,
+            "sells": 1
           },
           "h1": {
-            "buys": 6,
-            "sells": 4
+            "buys": 14,
+            "sells": 7
           },
           "h6": {
-            "buys": 45,
-            "sells": 45
+            "buys": 84,
+            "sells": 57
           },
           "h24": {
-            "buys": 254,
-            "sells": 239
+            "buys": 276,
+            "sells": 244
           }
         },
         "volume": {
-          "h24": 2933.76,
-          "h6": 527.26,
-          "h1": 45.04
+          "h24": 3080.24,
+          "h6": 1087.73,
+          "h1": 200.84,
+          "m5": 13.95
         },
         "priceChange": {
-          "h1": 0.44,
-          "h6": -1.59,
-          "h24": -2.11
+          "m5": 0.33,
+          "h1": -0.61,
+          "h6": -2.59,
+          "h24": -3.79
         },
         "liquidity": {
-          "base": 5260888,
-          "quote": 686.05958,
-          "usd": 5266.04
+          "base": 5374659,
+          "quote": 591.5762,
+          "usd": 5143.31
         },
-        "fdv": 866331,
-        "marketCap": 866331,
+        "fdv": 842761,
+        "marketCap": 842761,
         "pairCreatedAt": 1790405159000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -312,8 +316,8 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001456",
-        "priceUsd": "0.0008750",
+        "priceNative": "0.00001427",
+        "priceUsd": "0.0008393",
         "txns": {
           "m5": {
             "buys": 0,
@@ -325,31 +329,33 @@
           },
           "h6": {
             "buys": 0,
-            "sells": 0
+            "sells": 2
           },
           "h24": {
             "buys": 0,
-            "sells": 7
+            "sells": 5
           }
         },
         "volume": {
-          "h24": 44.64
+          "h24": 19.6,
+          "h6": 9.13
         },
         "priceChange": {
-          "h24": -1.7
+          "h6": -2.23,
+          "h24": -4.08
         },
         "liquidity": {
-          "base": 636554,
-          "quote": 16.08895,
-          "usd": 1523.61
+          "base": 658136,
+          "quote": 15.7792,
+          "usd": 1480.07
         },
-        "fdv": 870750,
-        "marketCap": 870750,
+        "fdv": 835265,
+        "marketCap": 835265,
         "pairCreatedAt": 1789507010000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -379,46 +385,47 @@
           "name": "USD Coin",
           "symbol": "USDC"
         },
-        "priceNative": "0.0008732",
-        "priceUsd": "0.0008732",
+        "priceNative": "0.0008436",
+        "priceUsd": "0.0008436",
         "txns": {
           "m5": {
             "buys": 0,
             "sells": 0
           },
           "h1": {
-            "buys": 0,
+            "buys": 1,
             "sells": 0
           },
           "h6": {
-            "buys": 0,
-            "sells": 1
+            "buys": 1,
+            "sells": 4
           },
           "h24": {
-            "buys": 10,
-            "sells": 15
+            "buys": 9,
+            "sells": 18
           }
         },
         "volume": {
-          "h24": 4.1,
-          "h6": 0.18
+          "h24": 3.83,
+          "h6": 1.13
         },
         "priceChange": {
-          "h6": -0.39,
-          "h24": -0.4
+          "h1": 0.01,
+          "h6": -2.43,
+          "h24": -3.74
         },
         "liquidity": {
-          "base": 110455,
-          "quote": 97.2567,
-          "usd": 193.71
+          "base": 112326,
+          "quote": 95.6679,
+          "usd": 190.43
         },
-        "fdv": 687524,
-        "marketCap": 687524,
+        "fdv": 664164,
+        "marketCap": 664164,
         "pairCreatedAt": 1794740648000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -451,8 +458,8 @@
           "name": "Seraphic Liquidity Router",
           "symbol": "SLR"
         },
-        "priceNative": "77.7049",
-        "priceUsd": "0.0008724",
+        "priceNative": "75.4776",
+        "priceUsd": "0.0008833",
         "txns": {
           "m5": {
             "buys": 0,
@@ -463,36 +470,110 @@
             "sells": 1
           },
           "h6": {
-            "buys": 3,
-            "sells": 1
+            "buys": 0,
+            "sells": 2
           },
           "h24": {
             "buys": 3,
-            "sells": 11
+            "sells": 13
           }
         },
         "volume": {
-          "h24": 0.54,
-          "h6": 0.15,
-          "h1": 0.03
+          "h24": 0.59,
+          "h6": 0.05,
+          "h1": 0.01
         },
         "priceChange": {
-          "h1": -4.88,
-          "h6": -0.7,
-          "h24": -4.98
+          "h1": 3.01,
+          "h6": 1.24,
+          "h24": -3.8
         },
         "liquidity": {
-          "base": 5130.03269,
-          "quote": 395179,
-          "usd": 8.91
+          "base": 5191.01223,
+          "quote": 390611,
+          "usd": 9.15
         },
-        "fdv": 686928,
-        "marketCap": 686928,
+        "fdv": 695406,
+        "marketCap": 695406,
         "pairCreatedAt": 1791768558000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
+          "websites": [
+            {
+              "url": "https://usepaid.app/",
+              "label": "Website"
+            }
+          ],
+          "socials": [
+            {
+              "url": "https://x.com/UsePaid",
+              "type": "twitter"
+            }
+          ]
+        }
+      },
+      {
+        "chainId": "solana",
+        "dexId": "meteora",
+        "url": "https://dexscreener.com/solana/abmbahxwn8qfz4sspcg71siy7jqcvbeynu28r2zmvznn",
+        "pairAddress": "ABMbahXWN8QFZ4SSpCg71siY7jqcVbeynU28R2ZMVZnN",
+        "labels": [
+          "DYN2"
+        ],
+        "baseToken": {
+          "address": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
+          "name": "Paid",
+          "symbol": "PAID"
+        },
+        "quoteToken": {
+          "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "name": "USD Coin",
+          "symbol": "USDC"
+        },
+        "priceNative": "0.0008638",
+        "priceUsd": "0.0008638",
+        "txns": {
+          "m5": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 1
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 2
+          },
+          "h24": {
+            "buys": 0,
+            "sells": 4
+          }
+        },
+        "volume": {
+          "h24": 0.03,
+          "h6": 0.01
+        },
+        "priceChange": {
+          "m5": -0.73,
+          "h1": -0.73,
+          "h6": -1.4,
+          "h24": -2.27
+        },
+        "liquidity": {
+          "base": 2571.1614,
+          "quote": 2.2142,
+          "usd": 4.43
+        },
+        "fdv": 680086,
+        "marketCap": 680086,
+        "pairCreatedAt": 1789621455000,
+        "info": {
+          "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
+          "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -525,8 +606,8 @@
           "name": "Wrapped SOL",
           "symbol": "SOL"
         },
-        "priceNative": "0.00001459",
-        "priceUsd": "0.0008665",
+        "priceNative": "0.00001441",
+        "priceUsd": "0.0008459",
         "txns": {
           "m5": {
             "buys": 0,
@@ -534,38 +615,39 @@
           },
           "h1": {
             "buys": 1,
-            "sells": 1
+            "sells": 2
           },
           "h6": {
-            "buys": 11,
-            "sells": 4
+            "buys": 4,
+            "sells": 7
           },
           "h24": {
-            "buys": 104,
-            "sells": 31
+            "buys": 102,
+            "sells": 26
           }
         },
         "volume": {
-          "h24": 0.29,
-          "h6": 0.01
+          "h24": 0.3,
+          "h6": 0.08,
+          "h1": 0.02
         },
         "priceChange": {
-          "h1": -0.49,
-          "h6": -2.02,
-          "h24": -3.65
+          "h1": 0.22,
+          "h6": -2.41,
+          "h24": -3.83
         },
         "liquidity": {
-          "base": 1936.6786,
-          "quote": 0.02872,
-          "usd": 3.38
+          "base": 1948.5168,
+          "quote": 0.02855,
+          "usd": 3.32
         },
-        "fdv": 862343,
-        "marketCap": 862343,
+        "fdv": 841800,
+        "marketCap": 841800,
         "pairCreatedAt": 1789733889000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -608,7 +690,7 @@
           },
           "h6": {
             "buys": 0,
-            "sells": 1
+            "sells": 0
           },
           "h24": {
             "buys": 0,
@@ -622,13 +704,13 @@
           "quote": 0.0007412,
           "usd": 3.25
         },
-        "fdv": 815350,
-        "marketCap": 815350,
+        "fdv": 815292,
+        "marketCap": 815292,
         "pairCreatedAt": 1794656126000,
         "info": {
           "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
           "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+          "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
           "websites": [
             {
               "url": "https://usepaid.app/",
@@ -659,48 +741,48 @@
         "name": "Wrapped SOL",
         "symbol": "SOL"
       },
-      "priceNative": "0.00001471",
-      "priceUsd": "0.0008740",
+      "priceNative": "0.00001425",
+      "priceUsd": "0.0008378",
       "txns": {
         "m5": {
           "buys": 0,
           "sells": 0
         },
         "h1": {
-          "buys": 3,
-          "sells": 1
+          "buys": 2,
+          "sells": 3
         },
         "h6": {
-          "buys": 8,
-          "sells": 12
+          "buys": 14,
+          "sells": 14
         },
         "h24": {
-          "buys": 75,
-          "sells": 50
+          "buys": 74,
+          "sells": 52
         }
       },
       "volume": {
-        "h24": 5339.59,
-        "h6": 392.1,
-        "h1": 63.31
+        "h24": 6614.47,
+        "h6": 1773.56,
+        "h1": 81.38
       },
       "priceChange": {
-        "h1": 2.09,
-        "h6": 0.52,
-        "h24": -1.36
+        "h1": -1.51,
+        "h6": -4.08,
+        "h24": -5.91
       },
       "liquidity": {
-        "base": 93044694,
-        "quote": 1339.8397,
-        "usd": 160901.85
+        "base": 93695637,
+        "quote": 1330.5253,
+        "usd": 156713.17
       },
-      "fdv": 688175,
-      "marketCap": 688175,
+      "fdv": 659621,
+      "marketCap": 659621,
       "pairCreatedAt": 1789500144000,
       "info": {
         "imageUrl": "https://cdn.dexscreener.com/cms/images/kQiqJ4FfkHR8RBtA?width=800&height=800&quality=95&format=auto",
         "header": "https://cdn.dexscreener.com/cms/images/JfUPYr-rIfV2rP6-?width=1500&height=500&quality=95&format=auto",
-        "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798546800000",
+        "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump?timestamp=1798575000000",
         "websites": [
           {
             "url": "https://usepaid.app/",
@@ -722,7 +804,7 @@
       "id": "paid",
       "ok": true,
       "url": "https://usepaid.app/paid",
-      "checkedAt": "2026-12-29T12:20:36.897Z",
+      "checkedAt": "2026-12-29T20:14:25.999Z",
       "hash": "a63a92b391387bbaf9507af811a9e7e5f20d46a5af21bff825c7401ae0590fff",
       "data": {
         "paused": false,
@@ -734,7 +816,7 @@
       "id": "docs",
       "ok": true,
       "url": "https://usepaid.app/docs",
-      "checkedAt": "2026-12-29T12:20:36.898Z",
+      "checkedAt": "2026-12-29T20:14:26.000Z",
       "hash": "c92678c3bacb22b8a613016186c70dc06e0f1b8fe778b21adb0dfbfa09a6829d",
       "data": {
         "paused": true,
@@ -746,7 +828,7 @@
       "id": "disclosures",
       "ok": true,
       "url": "https://usepaid.app/legal/disclosures",
-      "checkedAt": "2026-12-29T12:20:36.899Z",
+      "checkedAt": "2026-12-29T20:14:26.001Z",
       "hash": "6c811fa0832c74cff469163b1f79295451af528d696c95abaea5c95202fea8fc",
       "data": {
         "paused": true,
@@ -758,18 +840,18 @@
       "id": "analytics",
       "ok": true,
       "url": "https://usepaid.app/analytics",
-      "checkedAt": "2026-12-29T12:20:36.900Z",
-      "hash": "18e7b8e5435acb510a0da54ff066b5bf856053571e49c282879256759e62b51e",
+      "checkedAt": "2026-12-29T20:14:26.001Z",
+      "hash": "9263e9a0e844af70572e07924c933378eee1ac601706d7cbe4772a710f096268",
       "data": {
         "burnLinks": [
+          "https://solscan.io/tx/2tnAAahPH1E6eeX5oX5LefZH1FFLJCEnvZFPYaTrW3f2U2p3nN715iHXbtqY9a124sQnhFJsJUMEi7K2yxCUDk91",
           "https://solscan.io/tx/5jNWejJNfszYqpFURWrNTMdvaCrYkpQ6oZ2wWEBBCj9USDGRsewjoXcRMTZXhJzUv6X96WpuF3ry2LP9KXnFrcDv",
           "https://solscan.io/tx/rbMHA9YdZY9yqbRePKucFjP1WwHnv6Af1DJj6N2KoaeyQe2mZKgpw4Ke5yGMv3voWpvVaHRmtMSmLFsjvdj7amb",
           "https://solscan.io/tx/3uTpgrRUVxjjz2uS9mbTtLwLGsj8VX5iQrgG5P4Kgb7jJwqJfaCRgRznUWJsbAnA3bX72hPfobCowCcr9gLqVAHj",
           "https://solscan.io/tx/2v7gpA3thUWgStNuxfTmctrcrkAqAXzLAm4Zpjwt79ahfe76LxKbC9LMvZtWxRApLQN8efT8aS7vLJr1zFCFaDBn",
           "https://solscan.io/tx/2ndB74siZy4ZpeJU6cCvcdbpFc9sZCjbCb8yhy3nJD587QEcQbx3a1Wf8ZMEXmf2Lg44zwU6z7X3NriGtrfq4jKE",
           "https://solscan.io/tx/4KuFQhKYb4kdbsYgQextWAi4sDN5Daz5nDinp5EsVVtzcYrP4mwfRwunWKqdVxLxTgNuxpjgoPUaVHhfeatsJ9xD",
-          "https://solscan.io/tx/8RUgaYbtLcJqCGE49PgTSF8eKFakuxmrTpRkoxd9CzQ7A7kfdXiqfycNdTCqFuDjmyjjGTUDB7tqFdANhPqPb3V",
-          "https://solscan.io/tx/22GUV4Afz9LMyVvzotANRbnn3dPJ1GqCCbrRV9iRXnUgTnwnYm8VwzFZ6GYghSqjetzG2DVQzawQtrAieTYLjq5y"
+          "https://solscan.io/tx/8RUgaYbtLcJqCGE49PgTSF8eKFakuxmrTpRkoxd9CzQ7A7kfdXiqfycNdTCqFuDjmyjjGTUDB7tqFdANhPqPb3V"
         ],
         "notice": "官网记录需逐笔在 Solscan 核实；不将页面占位数字当作测量值。"
       }
@@ -778,7 +860,7 @@
       "id": "team",
       "ok": true,
       "url": "https://tw.rootdata.com/member/rylo?k=MzQ3NjM%3D",
-      "checkedAt": "2026-12-29T12:20:36.902Z",
+      "checkedAt": "2026-12-29T20:14:26.002Z",
       "hash": "a4bca7e374f0d8d353877fa25faef75ee7024740143641e3f1955989cd4414e2",
       "data": {
         "mentionsRylo": true
@@ -786,142 +868,146 @@
     },
     {
       "id": "github",
-      "ok": false,
-      "checkedAt": "2026-12-29T12:20:36.903Z",
+      "ok": true,
+      "checkedAt": "2026-12-29T20:14:26.002Z",
       "url": "https://api.github.com/users/UsePaid",
-      "error": "HTTP 403"
+      "data": {
+        "publicRepos": 0,
+        "followers": 69,
+        "url": "https://github.com/UsePaid"
+      }
     },
     {
       "id": "security",
       "ok": true,
-      "checkedAt": "2026-12-29T12:20:36.904Z",
+      "checkedAt": "2026-12-29T20:14:26.003Z",
       "url": "https://api.rugcheck.xyz/v1/tokens/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump/report",
       "data": {
         "mintAuthority": null,
         "freezeAuthority": null,
         "token": {
-          "supply": 787309987022852,
+          "supply": 787255639316082,
           "decimals": 6
         },
         "topHolders": [
           {
             "address": "F1Gw5qjivGuLcTsUBeq7ztzE4mi9uaDm7vQdz9sB9mp8",
             "owner": "6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA",
-            "pct": 11.81805086217093,
-            "amount": 93044694709312
+            "pct": 11.901947350340171,
+            "amount": 93698751703984
           },
           {
             "address": "BfYD3vgkATsDaaerMtNFbW2nAkspTr695zhtnpB8fsqf",
             "owner": "GkEg3cEW2V1RmvuM2CuhJGJmgBRbyyC5dNvBt5KGuxPy",
-            "pct": 2.3169246150549005,
+            "pct": 2.317084562514529,
             "amount": 18241378886118
           },
           {
             "address": "4JswK49JB9YqVpJNTWsVYDStWScy9EpSzpZj7fXdsM7n",
             "owner": "DYbZngFdHcaEEo4iLpjtAXKgXCECftbAhZeampomtCQc",
-            "pct": 1.9920058534886573,
+            "pct": 1.9921433703822848,
             "amount": 15683261026596
           },
           {
             "address": "EXAzaCgm2iS5ziqfu1kDcpz8QSBRiCUbYdh22y8cG9ZA",
             "owner": "J7rChsCMPnNuauGpjd25K3jjmhvsWAgA2JuJDKZcjsMe",
-            "pct": 1.9719844305888836,
+            "pct": 1.9721205653159484,
             "amount": 15525630364562
           },
           {
             "address": "7CPxAUpuee4buc54yyobrK6DTNYuTi7VvTMqW2nq5mbh",
             "owner": "GyVrpxQ2G8KdgcoKMus8bHHTsV9Xeiq7pAPYdgX1SHsC",
-            "pct": 1.8597252535136475,
+            "pct": 1.859853638497766,
             "amount": 14641802652099
           },
           {
             "address": "H1BDhK8AHkjEDR5v3c8eJJYJW7woQfRG7jg7ZM7aWsTS",
             "owner": "9yxRLkRjByd8Rzsog991mjtLGSYzDhusc3Ssp55MbvfJ",
-            "pct": 1.6471616270373297,
-            "amount": 12968267992073
+            "pct": 1.6328377271685561,
+            "amount": 12854607088015
           },
           {
             "address": "DQ12cNVPqXoeuoyW7MZPmV4CtzXRp2hK7ZexRri5hR1F",
             "owner": "BM9CcyErJcu2mjrFvUsRRrD3snGeHDDVirJLvL6EjvMN",
-            "pct": 1.5931647163613245,
-            "amount": 12543144921637
+            "pct": 1.5957773310140793,
+            "amount": 12562847029336
           },
           {
             "address": "CjzT3bii46snQTbCy7kp5aoEMUkWdySri83JU42MZ4Po",
             "owner": "1nc1nerator11111111111111111111111111111111",
-            "pct": 1.3464082686564878,
+            "pct": 1.346501217119634,
             "amount": 10600406765234
           },
           {
             "address": "7DDiUzv1y8a3c9vQdrY34xMJrvkU6M5uXRStKbGzBiXX",
             "owner": "5PFH5mLSUNADTZDGYuK7Fqy1aDbs842NRMMtbQz3s7qL",
-            "pct": 1.335391793415398,
+            "pct": 1.3354839813629809,
             "amount": 10513672955443
           },
           {
             "address": "Entd2rpgaD6rqbq8mEU2GDLoUknhekX53iWc228XdSdp",
             "owner": "2GpJeLLs6onFUbA5APNKpQEfMnnxExPv7wUZMbHv2LjX",
-            "pct": 1.3253720153970467,
+            "pct": 1.3254635116354434,
             "amount": 10434786242427
           },
           {
             "address": "Gox9nCpHpLMdGCFtQatjEtrn3CNUTbpScpuYNVLvrTK6",
             "owner": "7KLp2RYoAHj3YRHXFAd1tWYjTTFxTjR7YMfroWuYUHFu",
-            "pct": 1.211352492874218,
+            "pct": 1.2114361178453075,
             "amount": 9537099154449
           },
           {
             "address": "BwRqPjCHUU8N1jmQJG6j8NKUfa7sKetP3pcxA5RqAKoc",
             "owner": "E24KynzqGJiDdXo8jZ7e2Ps3cRvKUMN4hFjBadpohTv9",
-            "pct": 1.1431329652038025,
+            "pct": 1.1432118806819385,
             "amount": 9000000000000
           },
           {
             "address": "4fNfqPTH94RibhKKsn5WyM3q8ojwWsv9W2AyJWnfVWK8",
             "owner": "Gc5hVCBydc6k3Z7oc2cQEW4GThFQi2Fqk5HfKABqa2q8",
-            "pct": 1.0456343072334293,
-            "amount": 8232383328586
-          },
-          {
-            "address": "6odRBZuJsCqgdP4E4oBUg3hHvXkwkhk1boPcb3c5YVmi",
-            "owner": "2VggAjReKFS361eHDhp4Pard8W5aR34q2ZRfvNYxgYmx",
-            "pct": 1.0435459504761153,
-            "amount": 8215941487271
+            "pct": 1.0522329956116174,
+            "amount": 8283763596697
           },
           {
             "address": "2RwzKwiVeBQUr34CbLYj31JGVv5q8bbiwDEPgdBxhDte",
             "owner": "GymZHAcHfNdfbr9JV94KBRi3Mimow22NgzfvzBvpsunp",
-            "pct": 1.031823403622493,
+            "pct": 1.0318946349138018,
             "amount": 8123648705159
+          },
+          {
+            "address": "6odRBZuJsCqgdP4E4oBUg3hHvXkwkhk1boPcb3c5YVmi",
+            "owner": "2VggAjReKFS361eHDhp4Pard8W5aR34q2ZRfvNYxgYmx",
+            "pct": 1.024619767245943,
+            "amount": 8066376899191
           },
           {
             "address": "5za9S11jpSq4mjQ1vEHzn9WptuNyn6zT1wREVjseFPbS",
             "owner": "F3eYcsARN1SLBef41Hq1nFWdrFF31sFNnAcXExiv789m",
-            "pct": 0.9801781760313183,
+            "pct": 0.9802458420262417,
             "amount": 7717040670513
           },
           {
             "address": "A96kBmrNfp4y8pZeDCKFsH1X1CiWySMZKhnrsBrb7QeW",
             "owner": "5CsJLF3t1Qmhy4NyHiM82QPX1arBNcK42ouU5RAG7q35",
-            "pct": 0.9764435484936714,
+            "pct": 0.9765109566708896,
             "amount": 7687637574931
           },
           {
             "address": "2z1P8cTTAGETqKzvf7pZjqDQJ3v7sFvjLpcqGmNhKcNG",
             "owner": "8kf6fTyk8R6SrKi41G6Gq8PVYVRxEZh9bDsC72HkhpjG",
-            "pct": 0.9595737308938415,
+            "pct": 0.959639974473622,
             "amount": 7554819816175
           },
           {
             "address": "9StoyubsGjD1ntkUCAhbcHiQELYZkiKVTZ48LnfqyADx",
             "owner": "5XbGXzowPEH8mUm1VtjXVnrsnBun4v8qKFWbfiMK17wy",
-            "pct": 0.9237920080053417,
-            "amount": 7273106738345
+            "pct": 0.9497716059091884,
+            "amount": 7477130528143
           },
           {
             "address": "4ipeQUr9D7pRMcUiZY33nDfyyq2fYaVuVEqUxfkdojHY",
             "owner": "6dUaYX9Z6aQPY66BgD4yzu1saifGAZLrhQqF9BugJxJ1",
-            "pct": 0.8851020964400311,
+            "pct": 0.8851631989165286,
             "amount": 6968497200621
           }
         ],
@@ -936,7 +1022,7 @@
     "analytics": {
       "ok": false,
       "url": "https://usepaid.app/analytics",
-      "checkedAt": "2026-12-29T12:20:36.906Z",
+      "checkedAt": "2026-12-29T20:14:26.004Z",
       "error": "Daily series schema changed",
       "data": {
         "asOf": "2026-12-25T14:43:14.868Z",
@@ -2364,7 +2450,7 @@
     },
     "volume": {
       "ok": true,
-      "checkedAt": "2026-12-29T12:20:36.908Z",
+      "checkedAt": "2026-12-29T20:14:26.004Z",
       "url": "https://usepaid.app/api/analytics/volume",
       "data": {
         "sourceUrl": "https://usepaid.app/api/analytics/volume",
@@ -17339,34 +17425,45 @@
         "tokensBurned": 190200
       }
     ],
-    "checkedAt": "2026-12-29T12:20:39.214Z"
+    "checkedAt": "2026-12-29T20:14:28.578Z"
   },
   "social": {
-    "checkedAt": "2026-12-29T12:20:36.909Z",
+    "checkedAt": "2026-12-29T20:14:26.005Z",
     "sources": [
       {
         "id": "news",
         "name": "Google News · UsePaid",
         "ok": true,
-        "checkedAt": "2026-12-29T12:20:36.909Z",
+        "checkedAt": "2026-12-29T20:14:26.005Z",
         "url": "https://news.google.com/rss/search?q=UsePaid&hl=en-US&gl=US&ceid=US:en"
       },
       {
         "id": "protos",
         "name": "Protos · UsePaid",
         "ok": true,
-        "checkedAt": "2026-12-29T12:20:36.910Z",
+        "checkedAt": "2026-12-29T20:14:26.006Z",
         "url": "https://protos.com/tag/usepaid/feed/"
       },
       {
         "id": "x",
         "name": "X recent search",
         "ok": false,
-        "checkedAt": "2026-12-29T12:20:36.909Z",
+        "checkedAt": "2026-12-29T20:14:26.005Z",
         "error": "未配置 X_BEARER_TOKEN；当前提供历史原帖、外部报道及官方账号入口。"
       }
     ],
     "posts": [
+      {
+        "id": "f375bd438b83f3491b60",
+        "kind": "news",
+        "author": "CoinCodex",
+        "title": "Convert PAID to USDT — UsePaid to Tether Converter - CoinCodex",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sNEplT25OWl9TRl9xYzlndlZNOVNxdFlmUXZPRnd6ZTZJQk1sS2ZKdDAzWXY3SVhBRkZSUVhrbDRoMnExNEdaZ09nZmhwRDhnY3hSdWxNTFI?oc=5",
+        "sourceUrl": "https://news.google.com/rss/search?q=UsePaid&hl=en-US&gl=US&ceid=US:en",
+        "publishedAt": "2026-12-29T06:27:00.000Z",
+        "assessment": "待人工评价",
+        "verification": "RSS 标题索引；尚未核验全文。标题措辞不用于自动判断多空情绪。"
+      },
       {
         "id": "e0f762d32c0fec45da3e",
         "kind": "news",
@@ -18382,69 +18479,13 @@
   },
   "candles": {
     "ok": true,
-    "checkedAt": "2026-12-29T12:20:41.186Z",
+    "checkedAt": "2026-12-29T20:14:28.586Z",
     "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA/ohlcv/hour?aggregate=1&limit=168&currency=usd&token=98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
     "data": [
       {
-        "time": 1797933600,
-        "open": 0.0009015757377111279,
-        "high": 0.0009015757377111279,
-        "low": 0.0008930544570522639,
-        "close": 0.0008930544570522639,
-        "volume": 320.8399218135973
-      },
-      {
-        "time": 1797937200,
-        "open": 0.0008930544570522639,
-        "high": 0.0008930544570522639,
-        "low": 0.0008737337935631191,
-        "close": 0.0008737337935631191,
-        "volume": 1132.120673555882
-      },
-      {
-        "time": 1797940800,
-        "open": 0.0008737337935631191,
-        "high": 0.0008833191320640988,
-        "low": 0.0008728948732515674,
-        "close": 0.0008728948732515674,
-        "volume": 76.12792591824979
-      },
-      {
-        "time": 1797944400,
-        "open": 0.0008728948732515674,
-        "high": 0.0008728948732515674,
-        "low": 0.0008600897522941993,
-        "close": 0.0008718596196984258,
-        "volume": 963.3926841391471
-      },
-      {
-        "time": 1797948000,
-        "open": 0.0008718596196984258,
-        "high": 0.0008975241118739718,
-        "low": 0.0008659276156079167,
-        "close": 0.0008933730236864904,
-        "volume": 1763.0081717551175
-      },
-      {
-        "time": 1797951600,
-        "open": 0.0008933730236864904,
-        "high": 0.0009053740934979552,
-        "low": 0.0008925465288420898,
-        "close": 0.00090501120743051,
-        "volume": 324.31708227545397
-      },
-      {
-        "time": 1797955200,
-        "open": 0.00090501120743051,
-        "high": 0.0009237134508634316,
-        "low": 0.00090501120743051,
-        "close": 0.0009139239248293739,
-        "volume": 1087.2857090255836
-      },
-      {
         "time": 1797958800,
-        "open": 0.0009139239248293739,
-        "high": 0.0009139239248293739,
+        "open": 0.000846040141104224,
+        "high": 0.0008699085921927923,
         "low": 0.0008423114825345813,
         "close": 0.0008644366295225962,
         "volume": 5129.497894699784
@@ -19725,9 +19766,65 @@
         "time": 1798545600,
         "open": 0.0008670613720674876,
         "high": 0.0008692388488507232,
-        "low": 0.0008670613720674876,
-        "close": 0.0008692388488507232,
-        "volume": 33.90081221505271
+        "low": 0.0008473511586125373,
+        "close": 0.000850100561469808,
+        "volume": 1019.8757668128898
+      },
+      {
+        "time": 1798549200,
+        "open": 0.000850100561469808,
+        "high": 0.0008671964830219539,
+        "low": 0.000850100561469808,
+        "close": 0.0008669546841265233,
+        "volume": 732.7775461772093
+      },
+      {
+        "time": 1798552800,
+        "open": 0.0008669546841265233,
+        "high": 0.000872832414423883,
+        "low": 0.000864403467740669,
+        "close": 0.000864403467740669,
+        "volume": 171.4876028370844
+      },
+      {
+        "time": 1798556400,
+        "open": 0.000864403467740669,
+        "high": 0.000864403467740669,
+        "low": 0.000853598206112829,
+        "close": 0.0008569269746302782,
+        "volume": 141.96269218701468
+      },
+      {
+        "time": 1798560000,
+        "open": 0.0008569269746302782,
+        "high": 0.0008569269746302782,
+        "low": 0.0008517094951626047,
+        "close": 0.0008517094951626047,
+        "volume": 217.2915520654363
+      },
+      {
+        "time": 1798563600,
+        "open": 0.0008517094951626047,
+        "high": 0.0008633996310268316,
+        "low": 0.0008517094951626047,
+        "close": 0.0008588246928040316,
+        "volume": 251.80072867146995
+      },
+      {
+        "time": 1798567200,
+        "open": 0.0008588246928040316,
+        "high": 0.0008588246928040316,
+        "low": 0.0008333526636487066,
+        "close": 0.0008438772303027179,
+        "volume": 1073.3320815480085
+      },
+      {
+        "time": 1798570800,
+        "open": 0.0008438772303027179,
+        "high": 0.0008465343463454457,
+        "low": 0.0008376942375833556,
+        "close": 0.0008394867940502753,
+        "volume": 107.27087803416823
       }
     ],
     "error": null
@@ -21874,9 +21971,24 @@
       "liquidity": 160901.85,
       "volume24h": 5339.59,
       "pool": "6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA"
+    },
+    {
+      "time": "2026-12-29T20:14:28.578Z",
+      "price": 0.0008378,
+      "liquidity": 156713.17,
+      "volume24h": 6614.47,
+      "pool": "6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA"
     }
   ],
   "events": [
+    {
+      "id": "5c73a6a0053d77e34233",
+      "at": "2026-12-29T20:14:28.578Z",
+      "type": "source",
+      "title": "数据源恢复",
+      "detail": "github",
+      "runUrl": "https://github.com/keithprayer/usePaid/actions/runs/52604676791"
+    },
     {
       "id": "98d7f199ffcbf60b4387",
       "at": "2026-12-29T03:59:02.282Z",
@@ -22532,7 +22644,7 @@
     "disclosures": true,
     "analytics": true,
     "team": true,
-    "github": false,
+    "github": true,
     "security": true,
     "chart": true,
     "protocol": false,
@@ -22548,7 +22660,7 @@
     "drop24hPercent": 20,
     "historyLimit": 2880,
     "eventLimit": 300,
-    "runUrl": "https://github.com/keithprayer/usePaid/actions/runs/52519285765",
+    "runUrl": "https://github.com/keithprayer/usePaid/actions/runs/52604676791",
     "mode": "github-actions",
     "thresholdEvaluation": "evaluated"
   }
